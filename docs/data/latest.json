@@ -1,23 +1,44 @@
 {
-  "generated_at": "2026-12-03T14:09:07.664956+00:00",
+  "generated_at": "2026-12-04T09:23:25.754273+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Al-Shabab vs Al-Ettifaq",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-03T14:40:00Z",
-      "modele_a": null,
+      "match": "FC Tokyo vs Kawasaki Frontale",
+      "competition": "J League",
+      "commence_time": "2026-12-04T09:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 2.12,
-        "lambda_exterieur": 1.58,
-        "divergence_pinnacle_public_pct": 0.2,
+        "lambda_domicile": 2.2,
+        "lambda_exterieur": 1.3,
+        "divergence_pinnacle_public_pct": -0.0,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Neom vs Al-Kholood",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T12:40:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE NEOM",
+        "cote": 1.75,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.7,
+        "lambda_exterieur": 0.98,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.19,
-            "probabilite_modele": 50.9,
-            "ev_pct": 11.7
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.01,
+            "probabilite_modele": 49.9,
+            "ev_pct": 0.3
           }
         ]
       },
@@ -27,56 +48,24 @@
       }
     },
     {
-      "match": "Al-Taawoun vs Abha Club",
+      "match": "Al-Khaleej vs Al-Ittihad",
       "competition": "Saudi Pro League",
-      "commence_time": "2026-12-03T14:45:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": -1.4,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Al-Hilal vs Diriyah Club",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-03T17:30:00Z",
+      "commence_time": "2026-12-04T12:55:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
         "cote": 1.85,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.98,
-        "lambda_exterieur": 0.8,
-        "divergence_pinnacle_public_pct": 2.3,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Atlético Paso vs Sevilla",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 0.98,
-        "lambda_exterieur": 2.72,
-        "divergence_pinnacle_public_pct": 1.9,
+        "lambda_domicile": 1.4,
+        "lambda_exterieur": 2.32,
+        "divergence_pinnacle_public_pct": -0.1,
         "value_bets": [
           {
-            "marche": "VICTOIRE ATLÉTICO PASO",
-            "cote": 9.21,
-            "probabilite_modele": 11.5,
-            "ev_pct": 6.0
-          },
-          {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 50.5,
-            "ev_pct": 3.8
+            "cote": 2.21,
+            "probabilite_modele": 51.3,
+            "ev_pct": 13.2
           }
         ]
       },
@@ -86,50 +75,33 @@
       }
     },
     {
-      "match": "Real Ávila vs Getafe",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78
-      },
+      "match": "Al-Ahli vs Al-Faisaly KSA FC",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T15:15:00Z",
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 0.88,
-        "lambda_exterieur": 1.84,
-        "divergence_pinnacle_public_pct": 0.8,
+        "lambda_domicile": 2.78,
+        "lambda_exterieur": 0.84,
+        "divergence_pinnacle_public_pct": 2.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Varbergs BoIS vs Örgryte IS",
-      "competition": "Allsvenskan - Sweden",
-      "commence_time": "2026-12-03T18:00:00Z",
+      "match": "FC Dynamo Makhachkala vs Kryliya Sovetov",
+      "competition": "Premier League - Russia",
+      "commence_time": "2026-12-04T16:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.36,
-        "lambda_exterieur": 1.34,
-        "divergence_pinnacle_public_pct": -0.6,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Zaragoza vs Burgos CF",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.44,
-        "lambda_exterieur": 1.16,
-        "divergence_pinnacle_public_pct": 1.0,
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 1.32,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 48.6,
-            "ev_pct": 2.4
+            "cote": 2.09,
+            "probabilite_modele": 49.8,
+            "ev_pct": 4.0
           }
         ]
       },
@@ -139,24 +111,37 @@
       }
     },
     {
-      "match": "SD Amorebieta vs CA Osasuna",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
+      "match": "Galatasaray vs Çaykur Rizespor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-04T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.8,
-        "indice_fixe": 82
+        "pari": "VICTOIRE GALATASARAY",
+        "cote": 1.44,
+        "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 0.74,
-        "lambda_exterieur": 1.84,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 2.58,
+        "lambda_exterieur": 1.18,
+        "divergence_pinnacle_public_pct": 0.4,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Wieczysta Kraków vs Korona Kielce",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-04T17:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.34,
+        "lambda_exterieur": 1.32,
+        "divergence_pinnacle_public_pct": -0.6,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 52.4,
-            "ev_pct": 9.9
+            "cote": 2.18,
+            "probabilite_modele": 50.5,
+            "ev_pct": 10.1
           }
         ]
       },
@@ -164,6 +149,19 @@
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
+    },
+    {
+      "match": "Al-Nassr vs Al-Qadsiah",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T17:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.96,
+        "lambda_exterieur": 1.76,
+        "divergence_pinnacle_public_pct": 0.7,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
     }
   ]
 }
