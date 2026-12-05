@@ -1,60 +1,39 @@
 {
-  "generated_at": "2026-12-05T05:15:31.463858+00:00",
+  "generated_at": "2026-12-05T14:54:51.744156+00:00",
   "erreur": null,
-  "nb_matchs": 14,
+  "nb_matchs": 29,
   "matchs": [
     {
-      "match": "JEF United Chiba vs Kashima Antlers",
-      "competition": "J League",
-      "commence_time": "2026-12-05T04:00:00Z",
+      "match": "Amed SK vs Alanyaspor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-05T12:59:00Z",
       "modele_a": {
-        "pari": "PLUS DE 4.5 BUTS",
-        "cote": 1.85,
+        "pari": "VICTOIRE ALANYASPOR",
+        "cote": 1.69,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.12,
-        "lambda_exterieur": 2.48,
-        "divergence_pinnacle_public_pct": -25.3,
+        "lambda_domicile": 0.44,
+        "lambda_exterieur": 1.22,
+        "divergence_pinnacle_public_pct": 6.1,
         "value_bets": [
           {
-            "marche": "VICTOIRE KASHIMA ANTLERS",
-            "cote": 5.42,
-            "probabilite_modele": 42.9,
-            "ev_pct": 132.9
+            "marche": "VICTOIRE ALANYASPOR",
+            "cote": 24.82,
+            "probabilite_modele": 55.9,
+            "ev_pct": 1287.7
           },
           {
-            "marche": "PLUS DE 4.5 BUTS",
-            "cote": 2.23,
-            "probabilite_modele": 50.3,
-            "ev_pct": 12.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Jeju United FC vs Bucheon FC 1995",
-      "competition": "K League 1",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.74,
-        "lambda_exterieur": 0.98,
-        "divergence_pinnacle_public_pct": 1.2,
-        "value_bets": [
+            "marche": "PLUS DE 1.75 BUTS",
+            "cote": 8.75,
+            "probabilite_modele": 49.5,
+            "ev_pct": 333.3
+          },
           {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.2,
-            "probabilite_modele": 51.8,
-            "ev_pct": 13.8
+            "marche": "VICTOIRE AMED SK",
+            "cote": 13.12,
+            "probabilite_modele": 13.3,
+            "ev_pct": 75.0
           }
         ]
       },
@@ -64,41 +43,36 @@
       }
     },
     {
-      "match": "FC Anyang vs Gwangju FC",
-      "competition": "K League 1",
-      "commence_time": "2026-12-05T05:00:00Z",
+      "match": "Real Racing Club de Santander vs Deportivo La Coruña",
+      "competition": "La Liga - Spain",
+      "commence_time": "2026-12-05T13:00:00Z",
       "modele_a": {
-        "pari": "VICTOIRE FC ANYANG",
-        "cote": 1.7,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.68,
-        "lambda_exterieur": 0.92,
-        "divergence_pinnacle_public_pct": 2.4,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Tokyo Verdy vs Kyoto Purple Sanga",
-      "competition": "J League",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.85,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.73,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 0.74,
-        "lambda_exterieur": 0.96,
-        "divergence_pinnacle_public_pct": -1.4,
+        "lambda_domicile": 0.76,
+        "lambda_exterieur": 2.6,
+        "divergence_pinnacle_public_pct": 3.9,
         "value_bets": [
           {
-            "marche": "MOINS DE 1.5 BUTS",
-            "cote": 2.0,
-            "probabilite_modele": 50.6,
-            "ev_pct": 1.2
+            "marche": "VICTOIRE REAL RACING CLUB DE SANTANDER",
+            "cote": 436.2,
+            "probabilite_modele": 6.4,
+            "ev_pct": 2677.8
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 8.5,
+            "probabilite_modele": 43.7,
+            "ev_pct": 271.5
+          },
+          {
+            "marche": "NUL",
+            "cote": 14.43,
+            "probabilite_modele": 17.2,
+            "ev_pct": 148.4
           }
         ]
       },
@@ -108,37 +82,415 @@
       }
     },
     {
-      "match": "Urawa Red Diamonds vs Nagoya Grampus",
-      "competition": "J League",
-      "commence_time": "2026-12-05T05:00:00Z",
+      "match": "SC Fortuna Köln vs Hansa Rostock",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.19,
+        "lambda_exterieur": 3.16,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 7.37,
+            "probabilite_modele": 43.1,
+            "ev_pct": 217.7
+          },
+          {
+            "marche": "VICTOIRE SC FORTUNA KÖLN",
+            "cote": 219.57,
+            "probabilite_modele": 1.0,
+            "ev_pct": 112.9
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Real Sociedad B vs Leganés",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.34,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 9.28,
+            "probabilite_modele": 40.2,
+            "ev_pct": 272.5
+          },
+          {
+            "marche": "NUL",
+            "cote": 29.5,
+            "probabilite_modele": 10.3,
+            "ev_pct": 202.9
+          },
+          {
+            "marche": "VICTOIRE LEGANÉS",
+            "cote": 212.83,
+            "probabilite_modele": 0.5,
+            "ev_pct": 5.9
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "USL Dunkerque vs Red Star",
+      "competition": "Ligue 2 - France",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.27,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 3.82,
+        "lambda_exterieur": 0.38,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE RED STAR",
+            "cote": 307.0,
+            "probabilite_modele": 1.3,
+            "ev_pct": 295.7
+          },
+          {
+            "marche": "PLUS DE 5.5 BUTS",
+            "cote": 8.32,
+            "probabilite_modele": 24.7,
+            "ev_pct": 105.7
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "VfB Stuttgart II vs SG Sonnenhof Großaspach",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-05T13:00:05Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 3.48,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 7.16,
+            "probabilite_modele": 47.0,
+            "ev_pct": 236.6
+          },
+          {
+            "marche": "NUL",
+            "cote": 42.0,
+            "probabilite_modele": 3.5,
+            "ev_pct": 45.4
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "SC Verl vs FC Ingolstadt 04",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-05T13:01:33Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.04,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.96,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 11.42,
+            "probabilite_modele": 14.7,
+            "ev_pct": 68.3
+          },
+          {
+            "marche": "VICTOIRE SC VERL",
+            "cote": 1.83,
+            "probabilite_modele": 84.5,
+            "ev_pct": 54.9
+          },
+          {
+            "marche": "VICTOIRE FC INGOLSTADT 04",
+            "cote": 199.2,
+            "probabilite_modele": 0.7,
+            "ev_pct": 43.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Würzburger Kickers vs FC Viktoria Köln 1904",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-05T13:03:02Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.06,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.27,
+        "lambda_exterieur": 3.2,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 21.0,
+            "probabilite_modele": 6.4,
+            "ev_pct": 35.2
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "SV Meppen vs Rot-Weiss Essen",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-05T13:05:08Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.09,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 1.36,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 8.95,
+            "probabilite_modele": 26.1,
+            "ev_pct": 133.6
+          },
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 5.29,
+            "probabilite_modele": 41.2,
+            "ev_pct": 117.7
+          },
+          {
+            "marche": "VICTOIRE SV MEPPEN",
+            "cote": 97.29,
+            "probabilite_modele": 1.3,
+            "ev_pct": 25.9
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Cracovia Kraków vs Widzew Łódź",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-05T13:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.28,
+        "lambda_exterieur": 1.2,
+        "divergence_pinnacle_public_pct": 30.7,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE CRACOVIA KRAKÓW",
+            "cote": 3.06,
+            "probabilite_modele": 60.6,
+            "ev_pct": 85.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Monza vs Como",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-05T14:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.46,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": -4.3,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE COMO",
+            "cote": 3.5,
+            "probabilite_modele": 31.0,
+            "ev_pct": 8.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Modena vs Arezzo",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-05T14:01:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.84,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.5,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": -1.4,
+        "lambda_domicile": 1.98,
+        "lambda_exterieur": 0.74,
+        "divergence_pinnacle_public_pct": 0.9,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.2,
+            "probabilite_modele": 51.6,
+            "ev_pct": 13.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Cesena FC vs Carrarese",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-05T14:01:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.7,
+        "lambda_exterieur": 3.1,
+        "divergence_pinnacle_public_pct": -0.4,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.06,
+            "probabilite_modele": 52.7,
+            "ev_pct": 8.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Mantova vs Ascoli",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-05T14:02:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 3.02,
+        "lambda_exterieur": 2.3,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE ASCOLI",
+            "cote": 4.36,
+            "probabilite_modele": 23.8,
+            "ev_pct": 3.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Augsburg vs 1. FC Köln",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.44,
+        "lambda_exterieur": 1.1,
+        "divergence_pinnacle_public_pct": 2.7,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Sangju Sangmu FC vs Pohang Steelers",
-      "competition": "K League 1",
-      "commence_time": "2026-12-05T05:00:00Z",
+      "match": "Bayer Leverkusen vs Borussia Monchengladbach",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-05T14:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.4,
-        "lambda_exterieur": 1.24,
-        "divergence_pinnacle_public_pct": 0.2,
+        "lambda_domicile": 2.64,
+        "lambda_exterieur": 2.0,
+        "divergence_pinnacle_public_pct": 3.5,
         "value_bets": [
           {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 50.0,
-            "ev_pct": 7.3
+            "marche": "VICTOIRE BAYER LEVERKUSEN",
+            "cote": 1.97,
+            "probabilite_modele": 50.9,
+            "ev_pct": 0.6
           }
         ]
       },
@@ -148,47 +500,129 @@
       }
     },
     {
-      "match": "Cerezo Osaka vs Mito HollyHock",
-      "competition": "J League",
-      "commence_time": "2026-12-05T06:00:00Z",
+      "match": "Zenit St Petersburg vs FC Baltika Kaliningrad",
+      "competition": "Premier League - Russia",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.88,
+        "lambda_exterieur": 0.82,
+        "divergence_pinnacle_public_pct": -1.7,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FC BALTIKA KALININGRAD",
+            "cote": 17.5,
+            "probabilite_modele": 6.4,
+            "ev_pct": 11.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "RB Leipzig vs FSV Mainz 05",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-05T14:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.88,
+        "lambda_exterieur": 1.92,
+        "divergence_pinnacle_public_pct": 1.1,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FSV MAINZ 05",
+            "cote": 4.49,
+            "probabilite_modele": 22.8,
+            "ev_pct": 2.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Union Berlin vs Hamburger SV",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.36,
+        "lambda_exterieur": 2.12,
+        "divergence_pinnacle_public_pct": 0.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.21,
+            "probabilite_modele": 47.2,
+            "ev_pct": 4.2
+          },
+          {
+            "marche": "VICTOIRE HAMBURGER SV",
+            "cote": 3.03,
+            "probabilite_modele": 33.2,
+            "ev_pct": 0.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "SC Freiburg vs TSG Hoffenheim",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.62,
+        "lambda_exterieur": 1.04,
+        "divergence_pinnacle_public_pct": 2.6,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Al-Riyadh vs Al-Hazem",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-05T14:42:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.81,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.56,
-        "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": -0.6,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 1.96,
-            "probabilite_modele": 52.4,
-            "ev_pct": 2.8
-          }
-        ]
+        "lambda_domicile": 1.3,
+        "lambda_exterieur": 2.18,
+        "divergence_pinnacle_public_pct": -2.7,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
-      "match": "V-Varen Nagasaki vs Shimizu S Pulse",
-      "competition": "J League",
-      "commence_time": "2026-12-05T06:00:00Z",
+      "match": "Aalesund vs Bodø/Glimt",
+      "competition": "Eliteserien - Norway",
+      "commence_time": "2026-12-05T15:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.26,
-        "lambda_exterieur": 1.38,
-        "divergence_pinnacle_public_pct": -1.1,
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 3.48,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": [
           {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 49.9,
-            "ev_pct": 2.7
+            "marche": "MOINS DE 4.5 BUTS",
+            "cote": 2.28,
+            "probabilite_modele": 51.3,
+            "ev_pct": 17.2
           }
         ]
       },
@@ -198,73 +632,108 @@
       }
     },
     {
-      "match": "Western Sydney Wanderers vs Perth Glory",
-      "competition": "A-League",
-      "commence_time": "2026-12-05T08:40:00Z",
+      "match": "Aberdeen vs Dundee United",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.78,
+        "lambda_exterieur": 1.88,
+        "divergence_pinnacle_public_pct": -1.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.12,
+            "probabilite_modele": 50.2,
+            "ev_pct": 6.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Aston Villa vs Crystal Palace",
+      "competition": "EPL",
+      "commence_time": "2026-12-05T15:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
+        "pari": "VICTOIRE ASTON VILLA",
+        "cote": 1.61,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.4,
+        "lambda_exterieur": 1.3,
+        "divergence_pinnacle_public_pct": 0.1,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 2.05,
+            "probabilite_modele": 49.1,
+            "ev_pct": 0.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wigan Athletic vs Barnsley",
+      "competition": "FA Cup",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.74,
+        "lambda_exterieur": 1.78,
+        "divergence_pinnacle_public_pct": -0.8,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Charlton Athletic vs Birmingham City",
+      "competition": "Championship",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.85,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.5,
-        "lambda_exterieur": 1.28,
-        "divergence_pinnacle_public_pct": 2.3,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 1.96,
-            "probabilite_modele": 52.3,
-            "ev_pct": 2.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "FC Akron Tolyatti vs Gazovik Orenburg",
-      "competition": "Premier League - Russia",
-      "commence_time": "2026-12-05T10:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.3,
-        "lambda_exterieur": 1.32,
+        "lambda_domicile": 1.14,
+        "lambda_exterieur": 1.62,
         "divergence_pinnacle_public_pct": 0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Torku Konyaspor vs Gazişehir Gaziantep",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-05T10:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.56,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.3,
-        "value_bets": []
+      "match": "Bournemouth vs Hull City",
+      "competition": "EPL",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE BOURNEMOUTH",
+        "cote": 1.36,
+        "indice_fixe": 84
       },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "1. FC Kaiserslautern vs Greuther Fürth",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-05T12:00:00Z",
-      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.14,
-        "lambda_exterieur": 1.52,
+        "lambda_domicile": 2.62,
+        "lambda_exterieur": 1.0,
         "divergence_pinnacle_public_pct": 0.8,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 49.7,
-            "ev_pct": 5.6
+            "cote": 2.07,
+            "probabilite_modele": 50.7,
+            "ev_pct": 4.7
           }
         ]
       },
@@ -274,41 +743,41 @@
       }
     },
     {
-      "match": "1. FC Nürnberg vs VfL Bochum",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-05T12:00:00Z",
+      "match": "Rotherham United vs Bristol Rovers",
+      "competition": "FA Cup",
+      "commence_time": "2026-12-05T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 85
       },
       "modele_b": {
-        "lambda_domicile": 1.94,
-        "lambda_exterieur": 1.54,
-        "divergence_pinnacle_public_pct": 0.4,
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 1.42,
+        "divergence_pinnacle_public_pct": 1.4,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Karlsruher SC vs Holstein Kiel",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-05T12:00:00Z",
+      "match": "Shrewsbury Town vs Burton Albion",
+      "competition": "FA Cup",
+      "commence_time": "2026-12-05T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.7,
-        "lambda_exterieur": 1.82,
-        "divergence_pinnacle_public_pct": -0.3,
+        "lambda_domicile": 1.44,
+        "lambda_exterieur": 1.32,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 52.8,
-            "ev_pct": 12.1
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.01,
+            "probabilite_modele": 52.5,
+            "ev_pct": 5.4
           }
         ]
       },
