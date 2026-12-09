@@ -1,40 +1,39 @@
 {
-  "generated_at": "2026-12-09T03:03:39.947659+00:00",
+  "generated_at": "2026-12-09T19:42:15.924865+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 17,
   "matchs": [
-    {
-      "match": "Seoul E-Land FC vs Gwangju FC",
-      "competition": "K League 1",
-      "commence_time": "2026-12-09T10:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.28,
-        "lambda_exterieur": 1.3,
-        "divergence_pinnacle_public_pct": -0.7,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
     {
       "match": "Real Betis vs Como",
       "competition": "UEFA Champions League",
       "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
+        "pari": "MOINS DE 0.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.9,
-        "lambda_exterieur": 1.88,
-        "divergence_pinnacle_public_pct": 0.4,
+        "lambda_domicile": 0.23,
+        "lambda_exterieur": 0.3,
+        "divergence_pinnacle_public_pct": 12.1,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.0 BUTS",
-            "cote": 2.05,
-            "probabilite_modele": 52.7,
-            "ev_pct": 8.0
+            "marche": "PLUS DE 0.5 BUTS",
+            "cote": 10.83,
+            "probabilite_modele": 40.7,
+            "ev_pct": 341.1
+          },
+          {
+            "marche": "VICTOIRE REAL BETIS",
+            "cote": 20.33,
+            "probabilite_modele": 16.2,
+            "ev_pct": 229.5
+          },
+          {
+            "marche": "VICTOIRE COMO",
+            "cote": 14.14,
+            "probabilite_modele": 21.1,
+            "ev_pct": 197.9
           }
         ]
       },
@@ -48,20 +47,65 @@
       "competition": "UEFA Champions League",
       "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
-        "pari": "VICTOIRE SHAKHTAR DONETSK",
-        "cote": 1.65,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.41,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 2.84,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 6.84,
+            "probabilite_modele": 32.1,
+            "ev_pct": 119.7
+          },
+          {
+            "marche": "NUL",
+            "cote": 32.67,
+            "probabilite_modele": 6.4,
+            "ev_pct": 108.3
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Hellas Verona vs Avellino",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-09T18:02:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.8,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.36,
-        "lambda_exterieur": 2.36,
-        "divergence_pinnacle_public_pct": -0.4,
+        "lambda_domicile": 1.6,
+        "lambda_exterieur": 0.2,
+        "divergence_pinnacle_public_pct": -7.7,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 48.7,
-            "ev_pct": 2.0
+            "marche": "VICTOIRE AVELLINO",
+            "cote": 39.38,
+            "probabilite_modele": 5.0,
+            "ev_pct": 95.7
+          },
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.27,
+            "probabilite_modele": 53.6,
+            "ev_pct": 21.5
+          },
+          {
+            "marche": "NUL",
+            "cote": 5.6,
+            "probabilite_modele": 21.5,
+            "ev_pct": 20.4
           }
         ]
       },
@@ -71,37 +115,68 @@
       }
     },
     {
-      "match": "Hellas Verona vs Avellino",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T18:00:00Z",
+      "match": "Rayo Vallecano vs Athletic Bilbao",
+      "competition": "La Liga - Spain",
+      "commence_time": "2026-12-09T18:59:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.74,
-        "lambda_exterieur": 1.0,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 0.52,
+        "lambda_exterieur": 3.0,
+        "divergence_pinnacle_public_pct": null,
         "value_bets": []
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": false
+    },
+    {
+      "match": "Plymouth Argyle vs Peterborough United",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-09T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.06,
+        "lambda_exterieur": 1.44,
+        "divergence_pinnacle_public_pct": 0.5,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.18,
+            "probabilite_modele": 53.9,
+            "ev_pct": 17.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Arezzo vs Cesena FC",
       "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
-      "modele_a": null,
+      "commence_time": "2026-12-09T19:01:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 1.22,
-        "lambda_exterieur": 1.38,
-        "divergence_pinnacle_public_pct": -1.2,
+        "lambda_domicile": 1.56,
+        "lambda_exterieur": 1.92,
+        "divergence_pinnacle_public_pct": -2.7,
         "value_bets": [
           {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.07,
-            "probabilite_modele": 48.8,
-            "ev_pct": 0.9
+            "marche": "VICTOIRE CESENA FC",
+            "cote": 2.53,
+            "probabilite_modele": 44.4,
+            "ev_pct": 12.0
           }
         ]
       },
@@ -113,22 +188,22 @@
     {
       "match": "Palermo vs Cremonese",
       "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
+      "commence_time": "2026-12-09T19:01:00Z",
       "modele_a": {
-        "pari": "VICTOIRE PALERMO",
-        "cote": 1.83,
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.82,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.66,
-        "lambda_exterieur": 1.0,
-        "divergence_pinnacle_public_pct": 1.2,
+        "lambda_domicile": 2.2,
+        "lambda_exterieur": 1.52,
+        "divergence_pinnacle_public_pct": 3.1,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 50.1,
-            "ev_pct": 1.3
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 48.0,
+            "ev_pct": 1.0
           }
         ]
       },
@@ -140,18 +215,18 @@
     {
       "match": "Empoli vs Südtirol",
       "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
+      "commence_time": "2026-12-09T19:01:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.36,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": -1.0,
+        "lambda_domicile": 0.84,
+        "lambda_exterieur": 0.78,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": [
           {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 49.7,
-            "ev_pct": 0.5
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.15,
+            "probabilite_modele": 49.1,
+            "ev_pct": 5.7
           }
         ]
       },
@@ -161,24 +236,20 @@
       }
     },
     {
-      "match": "Plymouth Argyle vs Peterborough United",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-09T19:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
-      },
+      "match": "US Catanzaro 1929 vs Virtus Entella",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-09T19:01:00Z",
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.32,
-        "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 1.02,
+        "lambda_exterieur": 0.68,
+        "divergence_pinnacle_public_pct": 2.2,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.2,
-            "probabilite_modele": 52.2,
-            "ev_pct": 14.7
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.08,
+            "probabilite_modele": 51.2,
+            "ev_pct": 6.7
           }
         ]
       },
@@ -186,6 +257,158 @@
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
+    },
+    {
+      "match": "Derby County vs Bristol City",
+      "competition": "Championship",
+      "commence_time": "2026-12-09T19:45:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.4,
+        "lambda_exterieur": 1.22,
+        "divergence_pinnacle_public_pct": 0.8,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 49.5,
+            "ev_pct": 3.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Lincoln City vs Stoke City",
+      "competition": "Championship",
+      "commence_time": "2026-12-09T19:45:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.16,
+        "lambda_exterieur": 1.5,
+        "divergence_pinnacle_public_pct": 0.2,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.07,
+            "probabilite_modele": 50.1,
+            "ev_pct": 3.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Preston North End vs Portsmouth",
+      "competition": "Championship",
+      "commence_time": "2026-12-09T19:45:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.28,
+        "lambda_exterieur": 1.36,
+        "divergence_pinnacle_public_pct": -0.4,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.12,
+            "probabilite_modele": 49.7,
+            "ev_pct": 5.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Andorra CF vs Mallorca",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.44,
+        "lambda_exterieur": 1.18,
+        "divergence_pinnacle_public_pct": 1.3,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Arsenal vs Real Madrid",
+      "competition": "UEFA Champions League",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.0 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.04,
+        "lambda_exterieur": 1.74,
+        "divergence_pinnacle_public_pct": 1.0,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "PSV Eindhoven vs Atlético Madrid",
+      "competition": "UEFA Champions League",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.0 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.56,
+        "lambda_exterieur": 2.18,
+        "divergence_pinnacle_public_pct": -1.1,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.0 BUTS",
+            "cote": 2.09,
+            "probabilite_modele": 52.1,
+            "ev_pct": 8.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "RC Lens vs Bodø/Glimt",
+      "competition": "UEFA Champions League",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.88,
+        "lambda_exterieur": 1.78,
+        "divergence_pinnacle_public_pct": -0.2,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Borussia Dortmund vs Inter Milan",
+      "competition": "UEFA Champions League",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.72,
+        "lambda_exterieur": 1.94,
+        "divergence_pinnacle_public_pct": 0.1,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
     }
   ]
 }
