@@ -1,147 +1,111 @@
 {
-  "generated_at": "2026-12-13T10:51:00.456115+00:00",
+  "generated_at": "2026-12-14T02:56:16.151002+00:00",
   "erreur": null,
   "nb_matchs": 9,
   "matchs": [
     {
-      "match": "Kocaelispor vs Genclerbirligi SK",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-13T10:30:00Z",
+      "match": "Guadalajara vs Cruz Azul",
+      "competition": "Liga MX",
+      "commence_time": "2026-12-14T02:07:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.81,
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.85,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 2.02,
-        "lambda_exterieur": 0.54,
-        "divergence_pinnacle_public_pct": 1.9,
+        "lambda_domicile": 0.9,
+        "lambda_exterieur": 0.76,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Korona Kielce vs Jagiellonia Białystok",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-13T11:15:00Z",
+      "match": "Bayer Leverkusen vs 1. FC Köln",
+      "competition": "Frauen-Bundesliga",
+      "commence_time": "2026-12-14T17:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.44,
-        "lambda_exterieur": 1.2,
-        "divergence_pinnacle_public_pct": -0.2,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.04,
-            "probabilite_modele": 50.6,
-            "ev_pct": 3.4
-          }
-        ]
+        "lambda_domicile": 1.58,
+        "lambda_exterieur": 1.1,
+        "divergence_pinnacle_public_pct": -0.1,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
-      "match": "PSV Eindhoven vs SC Telstar",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-13T11:15:00Z",
+      "match": "AE Kifisia FC vs OFI Crete",
+      "competition": "Super League - Greece",
+      "commence_time": "2026-12-14T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 3.52,
-        "lambda_exterieur": 1.0,
-        "divergence_pinnacle_public_pct": 0.0,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 52.9,
-            "ev_pct": 11.5
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Lazio vs AS Roma",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-13T11:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.96,
-        "divergence_pinnacle_public_pct": -0.8,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.08,
-            "probabilite_modele": 51.8,
-            "ev_pct": 7.5
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "VfL Bochum vs 1. FC Heidenheim",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-13T12:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
+        "pari": "PLUS DE 2.25 BUTS",
         "cote": 1.83,
-        "indice_fixe": 82
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.94,
-        "lambda_exterieur": 1.56,
-        "divergence_pinnacle_public_pct": 1.3,
-        "value_bets": []
+        "lambda_domicile": 1.62,
+        "lambda_exterieur": 1.12,
+        "divergence_pinnacle_public_pct": 1.2,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.25 BUTS",
+            "cote": 1.96,
+            "probabilite_modele": 52.1,
+            "ev_pct": 2.4
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
-      "match": "SG Sonnenhof Großaspach vs Alemannia Aachen",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-12-13T12:30:00Z",
+      "match": "Gazişehir Gaziantep vs Besiktas JK",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-14T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 2.46,
+        "divergence_pinnacle_public_pct": 0.5,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.08,
+            "probabilite_modele": 52.5,
+            "ev_pct": 9.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Atalanta BC vs Genoa",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-14T17:30:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE ATALANTA BC",
         "cote": 1.85,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.68,
-        "lambda_exterieur": 2.04,
-        "divergence_pinnacle_public_pct": -1.3,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Anderlecht vs Charleroi",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-13T12:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.56,
-        "lambda_exterieur": 1.04,
-        "divergence_pinnacle_public_pct": 1.0,
+        "lambda_exterieur": 1.02,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 51.6,
-            "ev_pct": 4.1
+            "cote": 2.11,
+            "probabilite_modele": 49.3,
+            "ev_pct": 3.9
           }
         ]
       },
@@ -151,31 +115,81 @@
       }
     },
     {
-      "match": "VfL Osnabrück vs FC St. Pauli",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-13T12:30:00Z",
-      "modele_a": null,
+      "match": "Piast Gliwice vs Zagłębie Lubin",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-14T18:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
       "modele_b": {
-        "lambda_domicile": 1.1,
-        "lambda_exterieur": 1.62,
-        "divergence_pinnacle_public_pct": -1.2,
+        "lambda_domicile": 1.56,
+        "lambda_exterieur": 1.18,
+        "divergence_pinnacle_public_pct": 0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Greuther Fürth vs VfL Wolfsburg",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-13T12:30:00Z",
+      "match": "CD Eldense vs Andorra CF",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-14T19:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": -0.9,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Juventus vs Monza",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-14T19:45:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
+        "pari": "VICTOIRE JUVENTUS",
+        "cote": 1.39,
+        "indice_fixe": 84
+      },
+      "modele_b": {
+        "lambda_domicile": 2.6,
+        "lambda_exterieur": 1.08,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 2.11,
+            "probabilite_modele": 49.5,
+            "ev_pct": 4.5
+          },
+          {
+            "marche": "VICTOIRE MONZA",
+            "cote": 7.83,
+            "probabilite_modele": 12.8,
+            "ev_pct": 0.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Sochaux vs Montpellier",
+      "competition": "Ligue 2 - France",
+      "commence_time": "2026-12-14T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.84,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.94,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 1.02,
+        "lambda_exterieur": 1.52,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": []
       },
       "pinnacle_disponible": true
