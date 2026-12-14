@@ -1,111 +1,93 @@
 {
-  "generated_at": "2026-12-14T02:56:16.151002+00:00",
+  "generated_at": "2026-12-14T23:55:37.912737+00:00",
   "erreur": null,
   "nb_matchs": 9,
   "matchs": [
     {
-      "match": "Guadalajara vs Cruz Azul",
-      "competition": "Liga MX",
-      "commence_time": "2026-12-14T02:07:00Z",
+      "match": "Universidad Católica (CHI) vs Everton de Viña del Mar",
+      "competition": "Primera División - Chile",
+      "commence_time": "2026-12-14T23:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
+        "pari": "MOINS DE 2.5 BUTS",
         "cote": 1.85,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 0.9,
-        "lambda_exterieur": 0.76,
-        "divergence_pinnacle_public_pct": 0.1,
+        "lambda_domicile": 0.88,
+        "lambda_exterieur": 1.66,
+        "divergence_pinnacle_public_pct": -1.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Bayer Leverkusen vs 1. FC Köln",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-14T17:00:00Z",
+      "match": "Adelaide United vs Brisbane Roar",
+      "competition": "A-League",
+      "commence_time": "2026-12-15T08:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.1,
-        "divergence_pinnacle_public_pct": -0.1,
+        "lambda_domicile": 1.94,
+        "lambda_exterieur": 1.7,
+        "divergence_pinnacle_public_pct": -0.7,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.0 BUTS",
+            "cote": 2.04,
+            "probabilite_modele": 49.8,
+            "ev_pct": 1.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Al-Hazem vs Al-Qadsiah",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-15T14:50:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.0,
+        "lambda_exterieur": 2.58,
+        "divergence_pinnacle_public_pct": -0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "AE Kifisia FC vs OFI Crete",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-14T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
-      },
+      "match": "Al-Ahli vs Al-Ettifaq",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-15T17:30:00Z",
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.62,
-        "lambda_exterieur": 1.12,
+        "lambda_domicile": 2.64,
+        "lambda_exterieur": 1.08,
+        "divergence_pinnacle_public_pct": 1.7,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "CE Europa vs Málaga",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T18:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.2,
+        "lambda_exterieur": 1.44,
         "divergence_pinnacle_public_pct": 1.2,
         "value_bets": [
           {
-            "marche": "PLUS DE 2.25 BUTS",
-            "cote": 1.96,
-            "probabilite_modele": 52.1,
-            "ev_pct": 2.4
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Gazişehir Gaziantep vs Besiktas JK",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-14T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.32,
-        "lambda_exterieur": 2.46,
-        "divergence_pinnacle_public_pct": 0.5,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.08,
-            "probabilite_modele": 52.5,
-            "ev_pct": 9.5
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Atalanta BC vs Genoa",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-14T17:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE ATALANTA BC",
-        "cote": 1.85,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.68,
-        "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": -0.2,
-        "value_bets": [
-          {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 49.3,
-            "ev_pct": 3.9
+            "cote": 2.01,
+            "probabilite_modele": 50.6,
+            "ev_pct": 1.4
           }
         ]
       },
@@ -115,81 +97,81 @@
       }
     },
     {
-      "match": "Piast Gliwice vs Zagłębie Lubin",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-14T18:00:00Z",
+      "match": "Zamora CF vs Real Betis",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T18:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.56,
-        "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.2,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "CD Eldense vs Andorra CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-14T19:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.32,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": -0.9,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Juventus vs Monza",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-14T19:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE JUVENTUS",
-        "cote": 1.39,
-        "indice_fixe": 84
-      },
-      "modele_b": {
-        "lambda_domicile": 2.6,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.6,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 49.5,
-            "ev_pct": 4.5
-          },
-          {
-            "marche": "VICTOIRE MONZA",
-            "cote": 7.83,
-            "probabilite_modele": 12.8,
-            "ev_pct": 0.6
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Sochaux vs Montpellier",
-      "competition": "Ligue 2 - France",
-      "commence_time": "2026-12-14T19:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.84,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.02,
-        "lambda_exterieur": 1.52,
-        "divergence_pinnacle_public_pct": -0.7,
+        "lambda_domicile": 1.08,
+        "lambda_exterieur": 2.48,
+        "divergence_pinnacle_public_pct": 0.4,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.14,
+            "probabilite_modele": 47.8,
+            "ev_pct": 2.4
+          },
+          {
+            "marche": "VICTOIRE ZAMORA CF",
+            "cote": 7.21,
+            "probabilite_modele": 13.9,
+            "ev_pct": 0.2
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Barnsley vs Milton Keynes Dons",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.6,
+        "lambda_exterieur": 1.94,
+        "divergence_pinnacle_public_pct": -0.2,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Colchester United vs Port Vale",
+      "competition": "League 2",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.1,
+        "lambda_exterieur": 1.42,
+        "divergence_pinnacle_public_pct": -1.2,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Doncaster Rovers vs Oxford United",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.24,
+        "lambda_exterieur": 1.46,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": []
       },
       "pinnacle_disponible": true
