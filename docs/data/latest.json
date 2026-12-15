@@ -1,40 +1,39 @@
 {
-  "generated_at": "2026-12-14T23:55:37.912737+00:00",
+  "generated_at": "2026-12-15T17:45:35.006552+00:00",
   "erreur": null,
   "nb_matchs": 9,
   "matchs": [
     {
-      "match": "Universidad Católica (CHI) vs Everton de Viña del Mar",
-      "competition": "Primera División - Chile",
-      "commence_time": "2026-12-14T23:00:00Z",
+      "match": "Al-Ahli vs Al-Ettifaq",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-15T17:02:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.78,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 0.88,
-        "lambda_exterieur": 1.66,
-        "divergence_pinnacle_public_pct": -1.2,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Adelaide United vs Brisbane Roar",
-      "competition": "A-League",
-      "commence_time": "2026-12-15T08:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.94,
-        "lambda_exterieur": 1.7,
-        "divergence_pinnacle_public_pct": -0.7,
+        "lambda_domicile": 2.7,
+        "lambda_exterieur": 0.78,
+        "divergence_pinnacle_public_pct": -12.9,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.0 BUTS",
-            "cote": 2.04,
-            "probabilite_modele": 49.8,
-            "ev_pct": 1.8
+            "marche": "VICTOIRE AL-ETTIFAQ",
+            "cote": 41.5,
+            "probabilite_modele": 7.1,
+            "ev_pct": 195.2
+          },
+          {
+            "marche": "NUL",
+            "cote": 12.89,
+            "probabilite_modele": 15.2,
+            "ev_pct": 96.2
+          },
+          {
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.16,
+            "probabilite_modele": 53.9,
+            "ev_pct": 16.3
           }
         ]
       },
@@ -44,50 +43,24 @@
       }
     },
     {
-      "match": "Al-Hazem vs Al-Qadsiah",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-15T14:50:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 1.0,
-        "lambda_exterieur": 2.58,
-        "divergence_pinnacle_public_pct": -0.0,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Al-Ahli vs Al-Ettifaq",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-15T17:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 2.64,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 1.7,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
       "match": "CE Europa vs Málaga",
       "competition": "Copa del Rey",
       "commence_time": "2026-12-15T18:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
       "modele_b": {
         "lambda_domicile": 1.2,
-        "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": 1.2,
+        "lambda_exterieur": 1.56,
+        "divergence_pinnacle_public_pct": -1.2,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.01,
-            "probabilite_modele": 50.6,
-            "ev_pct": 1.4
+            "cote": 2.12,
+            "probabilite_modele": 47.7,
+            "ev_pct": 0.8
           }
         ]
       },
@@ -101,26 +74,20 @@
       "competition": "Copa del Rey",
       "commence_time": "2026-12-15T18:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
+        "pari": "VICTOIRE REAL BETIS",
+        "cote": 1.43,
+        "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 1.08,
-        "lambda_exterieur": 2.48,
-        "divergence_pinnacle_public_pct": 0.4,
+        "lambda_domicile": 0.72,
+        "lambda_exterieur": 1.94,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.14,
-            "probabilite_modele": 47.8,
-            "ev_pct": 2.4
-          },
-          {
-            "marche": "VICTOIRE ZAMORA CF",
-            "cote": 7.21,
-            "probabilite_modele": 13.9,
-            "ev_pct": 0.2
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.02,
+            "probabilite_modele": 50.2,
+            "ev_pct": 1.7
           }
         ]
       },
@@ -134,17 +101,27 @@
       "competition": "League 1",
       "commence_time": "2026-12-15T19:45:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
+        "pari": "PLUS DE 3.0 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.94,
-        "divergence_pinnacle_public_pct": -0.2,
-        "value_bets": []
+        "lambda_domicile": 1.72,
+        "lambda_exterieur": 2.04,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.0 BUTS",
+            "cote": 1.97,
+            "probabilite_modele": 52.3,
+            "ev_pct": 2.9
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Colchester United vs Port Vale",
@@ -152,13 +129,13 @@
       "commence_time": "2026-12-15T19:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.81,
+        "cote": 1.84,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.1,
-        "lambda_exterieur": 1.42,
-        "divergence_pinnacle_public_pct": -1.2,
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 1.46,
+        "divergence_pinnacle_public_pct": -0.5,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -169,9 +146,62 @@
       "commence_time": "2026-12-15T19:45:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.24,
-        "lambda_exterieur": 1.46,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 1.68,
+        "lambda_exterieur": 1.98,
+        "divergence_pinnacle_public_pct": 0.1,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Peterborough United vs Notts County",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.38,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": -1.0,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Antequera CF vs Villarreal",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.62,
+        "lambda_exterieur": 2.16,
+        "divergence_pinnacle_public_pct": -0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.25,
+            "probabilite_modele": 47.7,
+            "ev_pct": 7.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Zaragoza vs Barcelona",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.88,
+        "lambda_exterieur": 3.8,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
