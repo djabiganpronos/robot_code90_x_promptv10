@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:55:58.307425+00:00",
+  "generated_at": "2026-12-17T12:05:29.982805+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -8,20 +8,20 @@
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-17T14:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.26,
-        "lambda_exterieur": 2.52,
-        "divergence_pinnacle_public_pct": -1.1,
+        "lambda_domicile": 1.22,
+        "lambda_exterieur": 2.32,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.14,
-            "probabilite_modele": 47.6,
-            "ev_pct": 2.1
+            "cote": 2.16,
+            "probabilite_modele": 52.9,
+            "ev_pct": 14.3
           }
         ]
       },
@@ -36,15 +36,38 @@
       "commence_time": "2026-12-17T16:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 3.34,
+        "lambda_domicile": 3.4,
         "lambda_exterieur": 0.34,
-        "divergence_pinnacle_public_pct": 2.7,
+        "divergence_pinnacle_public_pct": 2.6,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 49.8,
-            "ev_pct": 5.7
+            "cote": 2.1,
+            "probabilite_modele": 48.7,
+            "ev_pct": 2.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Kongsvinger vs HamKam",
+      "competition": "Eliteserien - Norway",
+      "commence_time": "2026-12-17T17:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.66,
+        "lambda_exterieur": 1.98,
+        "divergence_pinnacle_public_pct": -1.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.31,
+            "probabilite_modele": 49.7,
+            "ev_pct": 14.7
           }
         ]
       },
@@ -59,19 +82,19 @@
       "commence_time": "2026-12-17T18:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.84,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.12,
-        "divergence_pinnacle_public_pct": -0.0,
+        "lambda_domicile": 1.7,
+        "lambda_exterieur": 1.04,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.0,
-            "probabilite_modele": 51.5,
-            "ev_pct": 3.3
+            "cote": 1.97,
+            "probabilite_modele": 52.1,
+            "ev_pct": 2.8
           }
         ]
       },
@@ -85,14 +108,14 @@
       "competition": "Copa del Rey",
       "commence_time": "2026-12-17T18:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 82
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.26,
-        "lambda_exterieur": 1.28,
-        "divergence_pinnacle_public_pct": -0.7,
+        "lambda_domicile": 1.36,
+        "lambda_exterieur": 1.34,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -101,17 +124,21 @@
       "match": "Wisła Płock vs Lech Poznań",
       "competition": "Ekstraklasa - Poland",
       "commence_time": "2026-12-17T19:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
       "modele_b": {
         "lambda_domicile": 1.02,
-        "lambda_exterieur": 1.6,
-        "divergence_pinnacle_public_pct": -0.1,
+        "lambda_exterieur": 1.56,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.13,
-            "probabilite_modele": 51.4,
-            "ev_pct": 9.3
+            "probabilite_modele": 52.3,
+            "ev_pct": 11.3
           }
         ]
       },
@@ -126,25 +153,19 @@
       "commence_time": "2026-12-17T20:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE AGF AARHUS",
-        "cote": 1.52,
-        "indice_fixe": 78
+        "cote": 1.39,
+        "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 1.24,
-        "lambda_exterieur": 2.42,
-        "divergence_pinnacle_public_pct": 0.6,
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 2.62,
+        "divergence_pinnacle_public_pct": -0.1,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 50.1,
-            "ev_pct": 7.9
-          },
-          {
-            "marche": "VICTOIRE INTER CLUB D'ESCALDES",
-            "cote": 5.69,
-            "probabilite_modele": 17.6,
-            "ev_pct": 0.3
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 2.17,
+            "probabilite_modele": 48.6,
+            "ev_pct": 5.3
           }
         ]
       },
@@ -158,69 +179,30 @@
       "competition": "UEFA Europa Conference League",
       "commence_time": "2026-12-17T20:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 4.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 78
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
       },
       "modele_b": {
         "lambda_domicile": 4.0,
-        "lambda_exterieur": 0.66,
+        "lambda_exterieur": 0.58,
         "divergence_pinnacle_public_pct": null,
         "value_bets": [
           {
             "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.5,
-            "probabilite_modele": 49.4,
-            "ev_pct": 23.3
+            "cote": 2.52,
+            "probabilite_modele": 51.1,
+            "ev_pct": 28.9
           },
           {
             "marche": "VICTOIRE LINCOLN RED IMPS FC",
-            "cote": 46.92,
-            "probabilite_modele": 2.5,
-            "ev_pct": 15.5
-          },
-          {
-            "marche": "NUL",
-            "cote": 17.71,
-            "probabilite_modele": 5.7,
-            "ev_pct": 0.4
+            "cote": 50.54,
+            "probabilite_modele": 2.0,
+            "ev_pct": 2.4
           }
         ]
       },
       "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Ajax vs Getafe",
-      "competition": "UEFA Europa Conference League",
-      "commence_time": "2026-12-17T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 85
-      },
-      "modele_b": {
-        "lambda_domicile": 2.56,
-        "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.2,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 1.98,
-            "probabilite_modele": 51.7,
-            "ev_pct": 2.3
-          },
-          {
-            "marche": "VICTOIRE GETAFE",
-            "cote": 6.8,
-            "probabilite_modele": 14.8,
-            "ev_pct": 0.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
