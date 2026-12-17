@@ -1,208 +1,777 @@
 {
-  "generated_at": "2026-12-17T12:05:29.982805+00:00",
+  "generated_at": "2026-12-17T21:38:15.800979+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 29,
   "matchs": [
-    {
-      "match": "Al-Riyadh vs Al-Ittihad",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-17T14:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 1.22,
-        "lambda_exterieur": 2.32,
-        "divergence_pinnacle_public_pct": 0.0,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.16,
-            "probabilite_modele": 52.9,
-            "ev_pct": 14.3
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Al-Hilal vs Abha Club",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-17T16:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 3.4,
-        "lambda_exterieur": 0.34,
-        "divergence_pinnacle_public_pct": 2.6,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 48.7,
-            "ev_pct": 2.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Kongsvinger vs HamKam",
-      "competition": "Eliteserien - Norway",
-      "commence_time": "2026-12-17T17:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.66,
-        "lambda_exterieur": 1.98,
-        "divergence_pinnacle_public_pct": -1.0,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.31,
-            "probabilite_modele": 49.7,
-            "ev_pct": 14.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Andorra CF vs Tenerife",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-17T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.7,
-        "lambda_exterieur": 1.04,
-        "divergence_pinnacle_public_pct": 0.3,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 1.97,
-            "probabilite_modele": 52.1,
-            "ev_pct": 2.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Cádiz CF vs Sporting Gijón",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-17T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.36,
-        "lambda_exterieur": 1.34,
-        "divergence_pinnacle_public_pct": -0.2,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Wisła Płock vs Lech Poznań",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-17T19:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 1.02,
-        "lambda_exterieur": 1.56,
-        "divergence_pinnacle_public_pct": -0.2,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.13,
-            "probabilite_modele": 52.3,
-            "ev_pct": 11.3
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Inter Club d'Escaldes vs AGF Aarhus",
       "competition": "UEFA Europa Conference League",
       "commence_time": "2026-12-17T20:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE AGF AARHUS",
-        "cote": 1.39,
-        "indice_fixe": 84
-      },
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.12,
-        "lambda_exterieur": 2.62,
-        "divergence_pinnacle_public_pct": -0.1,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.17,
-            "probabilite_modele": 48.6,
-            "ev_pct": 5.3
-          }
-        ]
+        "lambda_domicile": 0.13,
+        "lambda_exterieur": 0.7,
+        "divergence_pinnacle_public_pct": 0.7,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
       "match": "AS Monaco vs Lincoln Red Imps FC",
       "competition": "UEFA Europa Conference League",
       "commence_time": "2026-12-17T20:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.82,
+        "pari": "MOINS DE 6.25 BUTS",
+        "cote": 1.68,
         "indice_fixe": 82
       },
       "modele_b": {
         "lambda_domicile": 4.0,
-        "lambda_exterieur": 0.58,
+        "lambda_exterieur": 1.1,
         "divergence_pinnacle_public_pct": null,
         "value_bets": [
           {
-            "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.52,
-            "probabilite_modele": 51.1,
-            "ev_pct": 28.9
+            "marche": "VICTOIRE LINCOLN RED IMPS FC",
+            "cote": 184.0,
+            "probabilite_modele": 5.5,
+            "ev_pct": 914.2
           },
           {
-            "marche": "VICTOIRE LINCOLN RED IMPS FC",
-            "cote": 50.54,
-            "probabilite_modele": 2.0,
-            "ev_pct": 2.4
+            "marche": "NUL",
+            "cote": 103.08,
+            "probabilite_modele": 8.2,
+            "ev_pct": 741.3
+          },
+          {
+            "marche": "MOINS DE 6.25 BUTS",
+            "cote": 2.21,
+            "probabilite_modele": 65.4,
+            "ev_pct": 44.8
           }
         ]
       },
       "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Ajax vs Getafe",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.75 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 1.38,
+        "lambda_exterieur": 0.21,
+        "divergence_pinnacle_public_pct": -1.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE GETAFE",
+            "cote": 14.69,
+            "probabilite_modele": 7.0,
+            "ev_pct": 3.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Atalanta BC vs Mjällby AIF",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 3.56,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 79.83,
+            "probabilite_modele": 3.2,
+            "ev_pct": 156.1
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Panathinaikos FC vs Brighton and Hove Albion",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.0,
+        "lambda_exterieur": 1.32,
+        "divergence_pinnacle_public_pct": 0.2,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE PANATHINAIKOS FC",
+            "cote": 5.62,
+            "probabilite_modele": 22.5,
+            "ev_pct": 26.6
+          },
+          {
+            "marche": "VICTOIRE BRIGHTON AND HOVE ALBION",
+            "cote": 2.94,
+            "probabilite_modele": 39.6,
+            "ev_pct": 16.4
+          },
+          {
+            "marche": "MOINS DE 2.75 BUTS",
+            "cote": 1.84,
+            "probabilite_modele": 55.0,
+            "ev_pct": 1.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Crewe Alexandra vs Salford City",
+      "competition": "League 2",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.55,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 1.48,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 4.91,
+            "probabilite_modele": 23.3,
+            "ev_pct": 14.2
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Fleetwood Town vs Everton",
+      "competition": "EFL Cup",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.48,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 3.16,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 301.0,
+            "probabilite_modele": 4.7,
+            "ev_pct": 1314.4
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Universitatea Craiova vs FC Copenhagen",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 3.62,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 84.38,
+            "probabilite_modele": 3.0,
+            "ev_pct": 155.7
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.22,
+            "probabilite_modele": 49.8,
+            "ev_pct": 10.7
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FK Jablonec vs FC Iberia 1999",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.25 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 0.4,
+        "divergence_pinnacle_public_pct": 11.8,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FK JABLONEC",
+            "cote": 2.2,
+            "probabilite_modele": 53.8,
+            "ev_pct": 18.6
+          },
+          {
+            "marche": "MOINS DE 1.25 BUTS",
+            "cote": 2.13,
+            "probabilite_modele": 54.2,
+            "ev_pct": 15.6
+          },
+          {
+            "marche": "VICTOIRE FC IBERIA 1999",
+            "cote": 8.53,
+            "probabilite_modele": 12.0,
+            "ev_pct": 2.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Twente Enschede vs FC Kairat",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.88,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 10.42,
+            "probabilite_modele": 15.9,
+            "ev_pct": 65.7
+          },
+          {
+            "marche": "PLUS DE 1.75 BUTS",
+            "cote": 1.91,
+            "probabilite_modele": 53.8,
+            "ev_pct": 2.7
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Lugano vs Sint Truiden",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.75 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.6,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 20.92,
+            "probabilite_modele": 8.0,
+            "ev_pct": 67.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Midtjylland vs Hajduk Split",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.5,
+        "lambda_exterieur": 0.23,
+        "divergence_pinnacle_public_pct": 3.9,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 0.5 BUTS",
+            "cote": 2.06,
+            "probabilite_modele": 51.9,
+            "ev_pct": 6.8
+          },
+          {
+            "marche": "VICTOIRE FC MIDTJYLLAND",
+            "cote": 3.17,
+            "probabilite_modele": 33.1,
+            "ev_pct": 4.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Nordsjaelland vs KuPS Kuopio",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.75 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 4.0,
+        "lambda_exterieur": 0.5,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 103.17,
+            "probabilite_modele": 4.7,
+            "ev_pct": 387.4
+          },
+          {
+            "marche": "VICTOIRE KUPS KUOPIO",
+            "cote": 167.33,
+            "probabilite_modele": 1.6,
+            "ev_pct": 172.8
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "PFC CSKA Sofia vs FC Thun",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 3.6,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": []
+      },
+      "pinnacle_disponible": false
+    },
+    {
+      "match": "FK Borac Banja Luka vs Riga FC",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.92,
+        "lambda_exterieur": 4.0,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 103.25,
+            "probabilite_modele": 7.2,
+            "ev_pct": 640.1
+          },
+          {
+            "marche": "VICTOIRE FK BORAC BANJA LUKA",
+            "cote": 134.0,
+            "probabilite_modele": 4.1,
+            "ev_pct": 453.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FK Kauno Žalgiris vs SC Freiburg",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.75 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 2.64,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 94.83,
+            "probabilite_modele": 7.7,
+            "ev_pct": 631.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Gent vs SK Brann",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.88,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 25.96,
+            "probabilite_modele": 6.1,
+            "ev_pct": 59.3
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Pafos FC vs Hearts",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.09,
+        "lambda_exterieur": 1.62,
+        "divergence_pinnacle_public_pct": 1.0,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 5.13,
+            "probabilite_modele": 19.8,
+            "ev_pct": 1.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "SC Braga vs KF Egnatia",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 6.75 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 4.0,
+        "lambda_exterieur": 1.42,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE KF EGNATIA",
+            "cote": 116.75,
+            "probabilite_modele": 8.4,
+            "ev_pct": 879.3
+          },
+          {
+            "marche": "NUL",
+            "cote": 46.69,
+            "probabilite_modele": 9.8,
+            "ev_pct": 357.3
+          },
+          {
+            "marche": "MOINS DE 6.75 BUTS",
+            "cote": 1.83,
+            "probabilite_modele": 58.1,
+            "ev_pct": 6.2
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Real Ávila vs Real Madrid",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 3.5,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.19,
+            "probabilite_modele": 52.6,
+            "ev_pct": 15.1
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Red Star Belgrade vs Trabzonspor",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.26,
+        "lambda_exterieur": 1.0,
+        "divergence_pinnacle_public_pct": 11.0,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE RED STAR BELGRADE",
+            "cote": 5.43,
+            "probabilite_modele": 37.0,
+            "ev_pct": 101.0
+          },
+          {
+            "marche": "VICTOIRE TRABZONSPOR",
+            "cote": 5.96,
+            "probabilite_modele": 22.0,
+            "ev_pct": 30.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Sydney FC vs Perth Glory",
+      "competition": "A-League",
+      "commence_time": "2026-12-18T08:40:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE SYDNEY FC",
+        "cote": 1.67,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.76,
+        "lambda_exterieur": 0.9,
+        "divergence_pinnacle_public_pct": 2.0,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.11,
+            "probabilite_modele": 50.3,
+            "ev_pct": 6.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Al-Taawoun vs Al-Faisaly KSA FC",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-18T14:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.6,
+        "lambda_exterieur": 1.14,
+        "divergence_pinnacle_public_pct": 0.8,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Amed SK vs Goztepe",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.52,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": -0.7,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Nîmes Olympique vs Cannes",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.36,
+        "lambda_exterieur": 1.24,
+        "divergence_pinnacle_public_pct": 2.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE NÎMES OLYMPIQUE",
+            "cote": 2.55,
+            "probabilite_modele": 39.3,
+            "ev_pct": 0.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Stade de Reims vs FC Rouen",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE STADE DE REIMS",
+        "cote": 1.69,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.7,
+        "lambda_exterieur": 0.92,
+        "divergence_pinnacle_public_pct": -0.6,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FC ROUEN",
+            "cote": 5.17,
+            "probabilite_modele": 19.8,
+            "ev_pct": 2.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Kasimpasa SK vs Fenerbahce",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.24,
+        "lambda_exterieur": 2.52,
+        "divergence_pinnacle_public_pct": -0.4,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Nice vs Toulouse",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.52,
+        "lambda_exterieur": 1.22,
+        "divergence_pinnacle_public_pct": -0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.25,
+            "probabilite_modele": 48.4,
+            "ev_pct": 8.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "1. FC Nürnberg vs VfL Osnabrück",
+      "competition": "Bundesliga 2 - Germany",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.1,
+        "lambda_exterieur": 1.46,
+        "divergence_pinnacle_public_pct": -0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 1.94,
+            "probabilite_modele": 52.0,
+            "ev_pct": 0.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
