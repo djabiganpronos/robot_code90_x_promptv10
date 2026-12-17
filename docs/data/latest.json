@@ -1,526 +1,21 @@
 {
-  "generated_at": "2026-12-16T20:36:30.100947+00:00",
+  "generated_at": "2026-12-17T03:55:58.307425+00:00",
   "erreur": null,
-  "nb_matchs": 25,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Jagiellonia Białystok vs Pogoń Szczecin",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-16T19:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.54,
-        "lambda_exterieur": 0.25,
-        "divergence_pinnacle_public_pct": -8.1,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE POGOŃ SZCZECIN",
-            "cote": 29.31,
-            "probabilite_modele": 6.1,
-            "ev_pct": 79.8
-          },
-          {
-            "marche": "NUL",
-            "cote": 4.93,
-            "probabilite_modele": 23.4,
-            "ev_pct": 15.4
-          },
-          {
-            "marche": "PLUS DE 1.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 53.2,
-            "ev_pct": 7.4
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Crystal Palace vs Sunderland",
-      "competition": "EFL Cup",
-      "commence_time": "2026-12-16T19:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 2.06,
-        "lambda_exterieur": 0.68,
-        "divergence_pinnacle_public_pct": 1.1,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 52.0,
-            "ev_pct": 9.4
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "AS Roma vs Real Madrid",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.02,
-        "lambda_exterieur": 3.58,
-        "divergence_pinnacle_public_pct": 3.2,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE AS ROMA",
-            "cote": 48.14,
-            "probabilite_modele": 5.9,
-            "ev_pct": 182.5
-          },
-          {
-            "marche": "NUL",
-            "cote": 19.0,
-            "probabilite_modele": 10.8,
-            "ev_pct": 105.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Arosa vs Atlético Madrid",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.75 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 0.21,
-        "lambda_exterieur": 3.32,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": []
-      },
-      "pinnacle_disponible": false
-    },
-    {
-      "match": "Inter Milan vs Arsenal",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.02,
-        "lambda_exterieur": 4.0,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE INTER MILAN",
-            "cote": 80.33,
-            "probabilite_modele": 4.9,
-            "ev_pct": 291.7
-          },
-          {
-            "marche": "NUL",
-            "cote": 48.17,
-            "probabilite_modele": 7.7,
-            "ev_pct": 272.1
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Manchester City vs Austria Wien",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 3.42,
-        "lambda_exterieur": 0.15,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 1.96,
-            "probabilite_modele": 52.3,
-            "ev_pct": 2.4
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Lyon vs BK Hacken",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.78,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 3.18,
-        "lambda_exterieur": 0.58,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE BK HACKEN",
-            "cote": 27.14,
-            "probabilite_modele": 3.9,
-            "ev_pct": 5.2
-          },
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 1.98,
-            "probabilite_modele": 51.9,
-            "ev_pct": 2.7
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Bayern Munich vs Barcelona",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 4.0,
-        "lambda_exterieur": 1.36,
-        "divergence_pinnacle_public_pct": -4.7,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE BARCELONA",
-            "cote": 22.71,
-            "probabilite_modele": 7.1,
-            "ev_pct": 61.3
-          },
-          {
-            "marche": "NUL",
-            "cote": 11.89,
-            "probabilite_modele": 9.9,
-            "ev_pct": 17.9
-          },
-          {
-            "marche": "MOINS DE 5.5 BUTS",
-            "cote": 1.86,
-            "probabilite_modele": 54.0,
-            "ev_pct": 0.3
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "HB Køge vs Benfica",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 1.78,
-        "lambda_exterieur": 2.72,
-        "divergence_pinnacle_public_pct": 15.0,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE HB KØGE",
-            "cote": 15.0,
-            "probabilite_modele": 22.7,
-            "ev_pct": 240.8
-          },
-          {
-            "marche": "NUL",
-            "cote": 7.26,
-            "probabilite_modele": 20.6,
-            "ev_pct": 49.6
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Liverpool vs Bournemouth",
-      "competition": "EFL Cup",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 85
-      },
-      "modele_b": {
-        "lambda_domicile": 1.56,
-        "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": -1.6,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.13,
-            "probabilite_modele": 51.8,
-            "ev_pct": 10.4
-          },
-          {
-            "marche": "VICTOIRE BOURNEMOUTH",
-            "cote": 3.74,
-            "probabilite_modele": 28.0,
-            "ev_pct": 4.6
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Rayo Majadahonda vs CA Osasuna",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE CA OSASUNA",
-        "cote": 1.67,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 0.48,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": -0.4,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "CD Mirandés vs Deportivo La Coruña",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.1,
-        "lambda_exterieur": 1.66,
-        "divergence_pinnacle_public_pct": 0.2,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.0 BUTS",
-            "cote": 2.2,
-            "probabilite_modele": 47.1,
-            "ev_pct": 3.9
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Leuven vs Chelsea",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 0.46,
-        "lambda_exterieur": 4.0,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "NUL",
-            "cote": 48.0,
-            "probabilite_modele": 4.5,
-            "ev_pct": 115.4
-          },
-          {
-            "marche": "VICTOIRE LEUVEN",
-            "cote": 83.0,
-            "probabilite_modele": 1.4,
-            "ev_pct": 20.0
-          },
-          {
-            "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 52.1,
-            "ev_pct": 7.2
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Napoli vs Fiorentina",
-      "competition": "Coppa Italia",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.48,
-        "lambda_exterieur": 1.24,
-        "divergence_pinnacle_public_pct": 23.8,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE NAPOLI",
-            "cote": 5.84,
-            "probabilite_modele": 41.4,
-            "ev_pct": 141.7
-          },
-          {
-            "marche": "MOINS DE 2.0 BUTS",
-            "cote": 2.44,
-            "probabilite_modele": 47.8,
-            "ev_pct": 16.6
-          },
-          {
-            "marche": "NUL",
-            "cote": 3.9,
-            "probabilite_modele": 28.5,
-            "ev_pct": 11.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Paris Saint Germain vs Juventus",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE PARIS SAINT GERMAIN",
-        "cote": 1.6,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.28,
-        "lambda_exterieur": 0.42,
-        "divergence_pinnacle_public_pct": 4.8,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 1.5 BUTS",
-            "cote": 2.09,
-            "probabilite_modele": 50.2,
-            "ev_pct": 4.9
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Servette FC vs Paris FC",
-      "competition": "UEFA Champions League Women",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 0.58,
-        "lambda_exterieur": 1.98,
-        "divergence_pinnacle_public_pct": -1.6,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "UE Sant Andreu vs Valencia",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-16T20:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE VALENCIA",
-        "cote": 1.84,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 0.96,
-        "lambda_exterieur": 1.6,
-        "divergence_pinnacle_public_pct": -27.2,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE VALENCIA",
-            "cote": 3.68,
-            "probabilite_modele": 51.7,
-            "ev_pct": 90.1
-          },
-          {
-            "marche": "MOINS DE 2.0 BUTS",
-            "cote": 2.24,
-            "probabilite_modele": 52.2,
-            "ev_pct": 16.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Al-Riyadh vs Al-Ittihad",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-17T14:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.83,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.26,
         "lambda_exterieur": 2.52,
-        "divergence_pinnacle_public_pct": -1.0,
+        "divergence_pinnacle_public_pct": -1.1,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
@@ -541,15 +36,15 @@
       "commence_time": "2026-12-17T16:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 3.3,
-        "lambda_exterieur": 0.36,
-        "divergence_pinnacle_public_pct": 2.6,
+        "lambda_domicile": 3.34,
+        "lambda_exterieur": 0.34,
+        "divergence_pinnacle_public_pct": 2.7,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.18,
-            "probabilite_modele": 49.7,
-            "ev_pct": 8.5
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.12,
+            "probabilite_modele": 49.8,
+            "ev_pct": 5.7
           }
         ]
       },
@@ -562,17 +57,21 @@
       "match": "Andorra CF vs Tenerife",
       "competition": "Copa del Rey",
       "commence_time": "2026-12-17T18:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
       "modele_b": {
-        "lambda_domicile": 1.54,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": -1.3,
+        "lambda_domicile": 1.6,
+        "lambda_exterieur": 1.12,
+        "divergence_pinnacle_public_pct": -0.0,
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
             "cote": 2.0,
-            "probabilite_modele": 50.9,
-            "ev_pct": 2.0
+            "probabilite_modele": 51.5,
+            "ev_pct": 3.3
           }
         ]
       },
@@ -587,13 +86,13 @@
       "commence_time": "2026-12-17T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.84,
         "indice_fixe": 82
       },
       "modele_b": {
         "lambda_domicile": 1.26,
-        "lambda_exterieur": 1.3,
-        "divergence_pinnacle_public_pct": -0.8,
+        "lambda_exterieur": 1.28,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -627,19 +126,25 @@
       "commence_time": "2026-12-17T20:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE AGF AARHUS",
-        "cote": 1.53,
+        "cote": 1.52,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 0.82,
-        "lambda_exterieur": 1.86,
-        "divergence_pinnacle_public_pct": 0.7,
+        "lambda_domicile": 1.24,
+        "lambda_exterieur": 2.42,
+        "divergence_pinnacle_public_pct": 0.6,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.24,
-            "probabilite_modele": 50.0,
-            "ev_pct": 11.9
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.15,
+            "probabilite_modele": 50.1,
+            "ev_pct": 7.9
+          },
+          {
+            "marche": "VICTOIRE INTER CLUB D'ESCALDES",
+            "cote": 5.69,
+            "probabilite_modele": 17.6,
+            "ev_pct": 0.3
           }
         ]
       },
@@ -654,25 +159,31 @@
       "commence_time": "2026-12-17T20:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 4.5 BUTS",
-        "cote": 1.81,
+        "cote": 1.79,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 4.0,
-        "lambda_exterieur": 0.64,
+        "lambda_exterieur": 0.66,
         "divergence_pinnacle_public_pct": null,
         "value_bets": [
           {
             "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.47,
-            "probabilite_modele": 49.9,
-            "ev_pct": 23.2
+            "cote": 2.5,
+            "probabilite_modele": 49.4,
+            "ev_pct": 23.3
           },
           {
             "marche": "VICTOIRE LINCOLN RED IMPS FC",
-            "cote": 44.85,
-            "probabilite_modele": 2.3,
-            "ev_pct": 5.4
+            "cote": 46.92,
+            "probabilite_modele": 2.5,
+            "ev_pct": 15.5
+          },
+          {
+            "marche": "NUL",
+            "cote": 17.71,
+            "probabilite_modele": 5.7,
+            "ev_pct": 0.4
           }
         ]
       },
@@ -688,18 +199,24 @@
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
         "cote": 1.85,
-        "indice_fixe": 78
+        "indice_fixe": 85
       },
       "modele_b": {
         "lambda_domicile": 2.56,
         "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.3,
+        "divergence_pinnacle_public_pct": 0.2,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 1.99,
+            "cote": 1.98,
             "probabilite_modele": 51.7,
-            "ev_pct": 2.7
+            "ev_pct": 2.3
+          },
+          {
+            "marche": "VICTOIRE GETAFE",
+            "cote": 6.8,
+            "probabilite_modele": 14.8,
+            "ev_pct": 0.7
           }
         ]
       },
