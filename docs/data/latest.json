@@ -1,23 +1,33 @@
 {
-  "generated_at": "2026-12-18T11:46:58.911657+00:00",
+  "generated_at": "2026-12-18T17:06:58.193383+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 13,
   "matchs": [
     {
-      "match": "Al-Khaleej vs Diriyah Club",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-18T13:00:00Z",
-      "modele_a": null,
+      "match": "Amed SK vs Goztepe",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 1.7,
-        "lambda_exterieur": 1.88,
-        "divergence_pinnacle_public_pct": 0.3,
+        "lambda_domicile": 1.92,
+        "lambda_exterieur": 1.58,
+        "divergence_pinnacle_public_pct": -8.8,
         "value_bets": [
           {
+            "marche": "VICTOIRE GOZTEPE",
+            "cote": 4.4,
+            "probabilite_modele": 30.5,
+            "ev_pct": 34.3
+          },
+          {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 51.4,
-            "ev_pct": 7.7
+            "cote": 1.91,
+            "probabilite_modele": 53.1,
+            "ev_pct": 1.3
           }
         ]
       },
@@ -27,47 +37,31 @@
       }
     },
     {
-      "match": "Al-Taawoun vs Al-Faisaly KSA FC",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-18T14:45:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.5,
-        "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": -0.6,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Amed SK vs Goztepe",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.46,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": 0.1,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
       "match": "Nîmes Olympique vs Cannes",
       "competition": "Coupe de France",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.76,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.79,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.26,
-        "lambda_exterieur": 1.28,
-        "divergence_pinnacle_public_pct": -0.4,
-        "value_bets": []
+        "lambda_domicile": 1.72,
+        "lambda_exterieur": 1.74,
+        "divergence_pinnacle_public_pct": -9.8,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE CANNES",
+            "cote": 3.57,
+            "probabilite_modele": 38.1,
+            "ev_pct": 36.1
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Stade de Reims vs FC Rouen",
@@ -75,19 +69,19 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE STADE DE REIMS",
-        "cote": 1.74,
+        "cote": 1.68,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.66,
-        "lambda_exterieur": 0.92,
-        "divergence_pinnacle_public_pct": -1.2,
+        "lambda_domicile": 1.72,
+        "lambda_exterieur": 0.9,
+        "divergence_pinnacle_public_pct": 14.8,
         "value_bets": [
           {
-            "marche": "VICTOIRE FC ROUEN",
-            "cote": 4.96,
-            "probabilite_modele": 20.4,
-            "ev_pct": 1.5
+            "marche": "VICTOIRE STADE DE REIMS",
+            "cote": 2.28,
+            "probabilite_modele": 56.6,
+            "ev_pct": 29.1
           }
         ]
       },
@@ -101,33 +95,47 @@
       "competition": "Turkey Super League",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
+        "pari": "VICTOIRE FENERBAHCE",
+        "cote": 1.37,
+        "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 1.16,
-        "lambda_exterieur": 2.64,
-        "divergence_pinnacle_public_pct": -1.2,
-        "value_bets": []
+        "lambda_domicile": 1.06,
+        "lambda_exterieur": 2.62,
+        "divergence_pinnacle_public_pct": -1.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.42,
+            "probabilite_modele": 50.4,
+            "ev_pct": 21.9
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Nice vs Toulouse",
       "competition": "Coupe de France",
       "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 1.4,
-        "lambda_exterieur": 1.2,
-        "divergence_pinnacle_public_pct": -1.0,
+        "lambda_domicile": 1.96,
+        "lambda_exterieur": 1.56,
+        "divergence_pinnacle_public_pct": 2.0,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.27,
-            "probabilite_modele": 52.0,
-            "ev_pct": 17.9
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 1.91,
+            "probabilite_modele": 52.9,
+            "ev_pct": 1.2
           }
         ]
       },
@@ -141,14 +149,171 @@
       "competition": "Bundesliga 2 - Germany",
       "commence_time": "2026-12-18T17:30:00Z",
       "modele_a": {
-        "pari": "VICTOIRE 1. FC NÜRNBERG",
-        "cote": 1.85,
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.06,
+        "lambda_exterieur": 1.44,
+        "divergence_pinnacle_public_pct": -0.1,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 2.15,
+            "probabilite_modele": 53.3,
+            "ev_pct": 14.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Eintracht Frankfurt vs SC Freiburg",
+      "competition": "Frauen-Bundesliga",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.74,
+        "lambda_exterieur": 0.92,
+        "divergence_pinnacle_public_pct": 2.7,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "FC Energie Cottbus vs Holstein Kiel",
+      "competition": "Bundesliga 2 - Germany",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.83,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.2,
+        "lambda_domicile": 1.52,
+        "lambda_exterieur": 2.26,
+        "divergence_pinnacle_public_pct": -0.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.0,
+            "probabilite_modele": 52.6,
+            "ev_pct": 5.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Frosinone vs Lazio",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.72,
+        "lambda_exterieur": 1.92,
+        "divergence_pinnacle_public_pct": 0.8,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.05,
+            "probabilite_modele": 50.3,
+            "ev_pct": 3.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Viktoria Köln 1904 vs Waldhof Mannheim",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-18T18:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE FC VIKTORIA KÖLN 1904",
+        "cote": 1.51,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.46,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": 1.5,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "SC Telstar vs Willem II",
+      "competition": "Dutch Eredivisie",
+      "commence_time": "2026-12-18T19:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE SC TELSTAR",
+        "cote": 1.7,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.76,
+        "lambda_exterieur": 0.94,
+        "divergence_pinnacle_public_pct": 0.0,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.13,
+            "probabilite_modele": 49.2,
+            "ev_pct": 4.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Bayern Munich vs Werder Bremen",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.0 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 3.34,
         "lambda_exterieur": 1.48,
         "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 4.0 BUTS",
+            "cote": 2.36,
+            "probabilite_modele": 47.0,
+            "ev_pct": 10.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Hellas Verona vs Cremonese",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.66,
+        "lambda_exterieur": 1.04,
+        "divergence_pinnacle_public_pct": 0.7,
         "value_bets": []
       },
       "pinnacle_disponible": true
