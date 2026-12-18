@@ -1,27 +1,23 @@
 {
-  "generated_at": "2026-12-18T03:14:54.868695+00:00",
+  "generated_at": "2026-12-18T11:46:58.911657+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Sydney FC vs Perth Glory",
-      "competition": "A-League",
-      "commence_time": "2026-12-18T08:40:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE SYDNEY FC",
-        "cote": 1.66,
-        "indice_fixe": 78
-      },
+      "match": "Al-Khaleej vs Diriyah Club",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-18T13:00:00Z",
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.78,
-        "lambda_exterieur": 0.9,
-        "divergence_pinnacle_public_pct": 1.7,
+        "lambda_domicile": 1.7,
+        "lambda_exterieur": 1.88,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 49.9,
-            "ev_pct": 5.4
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 51.4,
+            "ev_pct": 7.7
           }
         ]
       },
@@ -34,15 +30,11 @@
       "match": "Al-Taawoun vs Al-Faisaly KSA FC",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-18T14:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78
-      },
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.9,
+        "lambda_domicile": 1.5,
+        "lambda_exterieur": 1.18,
+        "divergence_pinnacle_public_pct": -0.6,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -53,9 +45,9 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.48,
-        "lambda_exterieur": 1.24,
-        "divergence_pinnacle_public_pct": -0.6,
+        "lambda_domicile": 1.46,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -66,13 +58,13 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.81,
+        "cote": 1.76,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.34,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": 1.2,
+        "lambda_domicile": 1.26,
+        "lambda_exterieur": 1.28,
+        "divergence_pinnacle_public_pct": -0.4,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -83,19 +75,19 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE STADE DE REIMS",
-        "cote": 1.69,
+        "cote": 1.74,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.7,
+        "lambda_domicile": 1.66,
         "lambda_exterieur": 0.92,
-        "divergence_pinnacle_public_pct": -0.6,
+        "divergence_pinnacle_public_pct": -1.2,
         "value_bets": [
           {
             "marche": "VICTOIRE FC ROUEN",
-            "cote": 5.18,
-            "probabilite_modele": 19.8,
-            "ev_pct": 2.7
+            "cote": 4.96,
+            "probabilite_modele": 20.4,
+            "ev_pct": 1.5
           }
         ]
       },
@@ -110,13 +102,13 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.84,
+        "cote": 1.83,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.22,
-        "lambda_exterieur": 2.54,
-        "divergence_pinnacle_public_pct": -0.7,
+        "lambda_domicile": 1.16,
+        "lambda_exterieur": 2.64,
+        "divergence_pinnacle_public_pct": -1.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -127,15 +119,15 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.52,
-        "lambda_exterieur": 1.22,
-        "divergence_pinnacle_public_pct": -0.8,
+        "lambda_domicile": 1.4,
+        "lambda_exterieur": 1.2,
+        "divergence_pinnacle_public_pct": -1.0,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.25,
-            "probabilite_modele": 48.4,
-            "ev_pct": 8.9
+            "cote": 2.27,
+            "probabilite_modele": 52.0,
+            "ev_pct": 17.9
           }
         ]
       },
@@ -148,24 +140,18 @@
       "match": "1. FC Nürnberg vs VfL Osnabrück",
       "competition": "Bundesliga 2 - Germany",
       "commence_time": "2026-12-18T17:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 2.12,
-        "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 1.94,
-            "probabilite_modele": 52.0,
-            "ev_pct": 0.7
-          }
-        ]
+      "modele_a": {
+        "pari": "VICTOIRE 1. FC NÜRNBERG",
+        "cote": 1.85,
+        "indice_fixe": 78
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "modele_b": {
+        "lambda_domicile": 2.2,
+        "lambda_exterieur": 1.48,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
     }
   ]
 }
