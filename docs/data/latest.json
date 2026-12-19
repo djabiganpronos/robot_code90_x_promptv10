@@ -1,33 +1,35 @@
 {
-  "generated_at": "2026-12-19T11:14:15.957468+00:00",
+  "generated_at": "2026-12-19T16:16:24.825844+00:00",
   "erreur": null,
-  "nb_matchs": 10,
+  "nb_matchs": 54,
   "matchs": [
     {
-      "match": "Torku Konyaspor vs Eyüpspor",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-19T10:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE TORKU KONYASPOR",
-        "cote": 1.48,
-        "indice_fixe": 84
-      },
+      "match": "FSV Mainz 05 vs 1. FC Köln",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.9,
-        "lambda_exterieur": 0.72,
-        "divergence_pinnacle_public_pct": -19.0,
+        "lambda_domicile": 2.32,
+        "lambda_exterieur": 2.1,
+        "divergence_pinnacle_public_pct": 9.0,
         "value_bets": [
           {
-            "marche": "VICTOIRE EYÜPSPOR",
-            "cote": 27.37,
-            "probabilite_modele": 11.0,
-            "ev_pct": 201.2
+            "marche": "VICTOIRE 1. FC KÖLN",
+            "cote": 8.6,
+            "probabilite_modele": 26.9,
+            "ev_pct": 131.6
           },
           {
-            "marche": "NUL",
-            "cote": 6.98,
-            "probabilite_modele": 24.3,
-            "ev_pct": 69.4
+            "marche": "VICTOIRE FSV MAINZ 05",
+            "cote": 4.79,
+            "probabilite_modele": 36.3,
+            "ev_pct": 73.8
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 3.02,
+            "probabilite_modele": 48.4,
+            "ev_pct": 45.9
           }
         ]
       },
@@ -37,121 +39,1463 @@
       }
     },
     {
-      "match": "1. FC Köln vs VfB Stuttgart",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-19T11:01:00Z",
+      "match": "FC Limonest vs Annecy FC",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 0.78,
+        "lambda_exterieur": 0.9,
+        "divergence_pinnacle_public_pct": 8.6,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FC LIMONEST",
+            "cote": 12.38,
+            "probabilite_modele": 22.7,
+            "ev_pct": 181.3
+          },
+          {
+            "marche": "VICTOIRE ANNECY FC",
+            "cote": 6.81,
+            "probabilite_modele": 30.5,
+            "ev_pct": 107.5
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 3.93,
+            "probabilite_modele": 32.7,
+            "ev_pct": 28.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Augsburg vs SC Paderborn",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 5.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.58,
+        "lambda_exterieur": 3.24,
+        "divergence_pinnacle_public_pct": -63.8,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE SC PADERBORN",
+            "cote": 74.24,
+            "probabilite_modele": 48.7,
+            "ev_pct": 3516.1
+          },
+          {
+            "marche": "NUL",
+            "cote": 7.75,
+            "probabilite_modele": 23.9,
+            "ev_pct": 85.2
+          },
+          {
+            "marche": "PLUS DE 5.5 BUTS",
+            "cote": 2.81,
+            "probabilite_modele": 53.2,
+            "ev_pct": 49.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.46,
+        "lambda_exterieur": 0.17,
+        "divergence_pinnacle_public_pct": -7.6,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 25.9,
+            "probabilite_modele": 10.5,
+            "ev_pct": 172.0
+          },
+          {
+            "marche": "VICTOIRE EINTRACHT FRANKFURT",
+            "cote": 91.56,
+            "probabilite_modele": 1.8,
+            "ev_pct": 63.2
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.18,
+            "probabilite_modele": 49.1,
+            "ev_pct": 7.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "FC Chambly Oise vs SAS Épinal",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 4.0,
+        "lambda_exterieur": 0.42,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 50.6,
+            "probabilite_modele": 4.3,
+            "ev_pct": 115.1
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 3.12,
+            "probabilite_modele": 46.7,
+            "ev_pct": 46.0
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Saint-Pryvé Saint-Hilaire vs Orléans",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.05,
+        "lambda_exterieur": 1.94,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 9.62,
+            "probabilite_modele": 15.0,
+            "ev_pct": 44.6
+          },
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.02,
+            "probabilite_modele": 56.6,
+            "ev_pct": 14.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Thaon vs US Quevilly-Rouen",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.74,
+        "lambda_exterieur": 0.76,
+        "divergence_pinnacle_public_pct": -6.6,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE US QUEVILLY-ROUEN",
+            "cote": 60.61,
+            "probabilite_modele": 5.7,
+            "ev_pct": 242.8
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 3.24,
+            "probabilite_modele": 46.7,
+            "ev_pct": 51.4
+          },
+          {
+            "marche": "NUL",
+            "cote": 6.83,
+            "probabilite_modele": 15.7,
+            "ev_pct": 7.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Elversberg vs Hamburger SV",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:31:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.34,
+        "lambda_exterieur": 1.02,
+        "divergence_pinnacle_public_pct": 13.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE HAMBURGER SV",
+            "cote": 11.5,
+            "probabilite_modele": 21.2,
+            "ev_pct": 144.1
+          },
+          {
+            "marche": "VICTOIRE ELVERSBERG",
+            "cote": 4.75,
+            "probabilite_modele": 38.7,
+            "ev_pct": 83.8
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 3.21,
+            "probabilite_modele": 47.0,
+            "ev_pct": 50.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Accrington Stanley vs Chesterfield FC",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.8,
+        "lambda_exterieur": 0.7,
+        "divergence_pinnacle_public_pct": -3.5,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE CHESTERFIELD FC",
+            "cote": 22.85,
+            "probabilite_modele": 6.1,
+            "ev_pct": 40.2
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.32,
+            "probabilite_modele": 46.3,
+            "ev_pct": 7.3
+          },
+          {
+            "marche": "NUL",
+            "cote": 7.8,
+            "probabilite_modele": 13.1,
+            "ev_pct": 2.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Grimsby Town vs Barnet",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE GRIMSBY TOWN",
+        "cote": 1.4,
+        "indice_fixe": 84
+      },
+      "modele_b": {
+        "lambda_domicile": 1.94,
+        "lambda_exterieur": 0.68,
+        "divergence_pinnacle_public_pct": -4.1,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE BARNET",
+            "cote": 11.69,
+            "probabilite_modele": 11.3,
+            "ev_pct": 32.0
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.26,
+            "probabilite_modele": 48.9,
+            "ev_pct": 10.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Southampton vs Blackburn Rovers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE SOUTHAMPTON",
+        "cote": 1.73,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.8,
+        "lambda_exterieur": 1.78,
+        "divergence_pinnacle_public_pct": -22.6,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE BLACKBURN ROVERS",
+            "cote": 16.85,
+            "probabilite_modele": 19.2,
+            "ev_pct": 224.3
+          },
+          {
+            "marche": "NUL",
+            "cote": 5.32,
+            "probabilite_modele": 23.8,
+            "ev_pct": 26.7
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.05,
+            "probabilite_modele": 49.2,
+            "ev_pct": 0.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Blackpool vs Burton Albion",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.0,
+        "lambda_exterieur": 0.7,
+        "divergence_pinnacle_public_pct": 3.1,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.19,
+            "probabilite_modele": 51.8,
+            "ev_pct": 13.6
+          },
+          {
+            "marche": "VICTOIRE BURTON ALBION",
+            "cote": 4.41,
+            "probabilite_modele": 23.6,
+            "ev_pct": 4.1
+          },
+          {
+            "marche": "VICTOIRE BLACKPOOL",
+            "cote": 2.47,
+            "probabilite_modele": 40.8,
+            "ev_pct": 1.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Bournemouth vs Coventry City",
+      "competition": "EPL",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.38,
+        "lambda_exterieur": 0.32,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.0 BUTS",
+            "cote": 2.24,
+            "probabilite_modele": 50.6,
+            "ev_pct": 13.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Bromley FC vs Bradford City",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.15,
+        "lambda_exterieur": 1.48,
+        "divergence_pinnacle_public_pct": 0.4,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 1.5 BUTS",
+            "cote": 2.44,
+            "probabilite_modele": 52.6,
+            "ev_pct": 28.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Rochdale vs Bristol Rovers",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.82,
+        "lambda_exterieur": 0.84,
+        "divergence_pinnacle_public_pct": 3.2,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.26,
+            "probabilite_modele": 50.7,
+            "ev_pct": 14.5
+          },
+          {
+            "marche": "VICTOIRE ROCHDALE",
+            "cote": 3.36,
+            "probabilite_modele": 31.3,
+            "ev_pct": 5.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Burnley vs Stoke City",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.76,
+        "lambda_exterieur": 4.0,
+        "divergence_pinnacle_public_pct": -5.6,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 4.0 BUTS",
+            "cote": 2.33,
+            "probabilite_modele": 51.8,
+            "ev_pct": 20.4
+          },
+          {
+            "marche": "VICTOIRE STOKE CITY",
+            "cote": 1.32,
+            "probabilite_modele": 89.1,
+            "ev_pct": 18.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Gillingham vs Cheltenham Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.94,
+        "lambda_exterieur": 0.66,
+        "divergence_pinnacle_public_pct": 3.5,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE GILLINGHAM",
+            "cote": 2.61,
+            "probabilite_modele": 39.6,
+            "ev_pct": 3.2
+          },
+          {
+            "marche": "MOINS DE 1.5 BUTS",
+            "cote": 1.98,
+            "probabilite_modele": 51.1,
+            "ev_pct": 1.5
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "York City vs Crawley Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 4.0,
+        "lambda_exterieur": 0.54,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE CRAWLEY TOWN",
+            "cote": 76.0,
+            "probabilite_modele": 1.8,
+            "ev_pct": 38.6
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.2,
+            "probabilite_modele": 48.6,
+            "ev_pct": 6.9
+          },
+          {
+            "marche": "NUL",
+            "cote": 21.4,
+            "probabilite_modele": 5.0,
+            "ev_pct": 6.2
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Derby County vs Lincoln City",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 0.78,
+        "lambda_exterieur": 0.72,
+        "divergence_pinnacle_public_pct": 0.7,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 1.0 BUTS",
+            "cote": 2.23,
+            "probabilite_modele": 53.0,
+            "ev_pct": 18.1
+          },
+          {
+            "marche": "VICTOIRE LINCOLN CITY",
+            "cote": 3.65,
+            "probabilite_modele": 27.7,
+            "ev_pct": 1.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wycombe Wanderers vs Doncaster Rovers",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 0.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.6,
+        "lambda_exterieur": 0.32,
+        "divergence_pinnacle_public_pct": 2.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 0.5 BUTS",
+            "cote": 2.01,
+            "probabilite_modele": 54.1,
+            "ev_pct": 8.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Motherwell vs Dundee FC",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.64,
+        "lambda_exterieur": 1.1,
+        "divergence_pinnacle_public_pct": -20.3,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE DUNDEE FC",
+            "cote": 33.8,
+            "probabilite_modele": 11.1,
+            "ev_pct": 275.0
+          },
+          {
+            "marche": "NUL",
+            "cote": 10.97,
+            "probabilite_modele": 19.6,
+            "ev_pct": 114.5
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.27,
+            "probabilite_modele": 52.0,
+            "ev_pct": 18.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "St Mirren vs Falkirk F.C.",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 3.2,
+        "lambda_exterieur": 1.4,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FALKIRK F.C.",
+            "cote": 11.69,
+            "probabilite_modele": 13.4,
+            "ev_pct": 56.2
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.26,
+            "probabilite_modele": 49.3,
+            "ev_pct": 11.4
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Leeds United vs Fulham",
+      "competition": "EPL",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE LEEDS UNITED",
+        "cote": 1.55,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.3,
+        "lambda_exterieur": 0.32,
+        "divergence_pinnacle_public_pct": 4.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 1.0 BUTS",
+            "cote": 2.2,
+            "probabilite_modele": 49.3,
+            "ev_pct": 8.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Hibernian vs St Johnstone",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
         "cote": 1.81,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.76,
-        "lambda_exterieur": 0.8,
-        "divergence_pinnacle_public_pct": 1.9,
+        "lambda_domicile": 3.26,
+        "lambda_exterieur": 0.27,
+        "divergence_pinnacle_public_pct": null,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 1.92,
-            "probabilite_modele": 52.8,
-            "ev_pct": 1.3
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.35,
+            "probabilite_modele": 46.9,
+            "ev_pct": 10.2
           }
         ]
       },
-      "pinnacle_disponible": true,
+      "pinnacle_disponible": false,
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
     },
     {
-      "match": "VfL Wolfsburg vs Arminia Bielefeld",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
+      "match": "Manchester City vs Hull City",
+      "competition": "EPL",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": 3.3,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.07,
-            "probabilite_modele": 51.6,
-            "ev_pct": 6.9
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Karlsruher SC vs Dynamo Dresden",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.74,
-        "lambda_exterieur": 1.94,
-        "divergence_pinnacle_public_pct": 0.3,
+        "lambda_domicile": 2.6,
+        "lambda_exterieur": 0.15,
+        "divergence_pinnacle_public_pct": 1.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "FC St. Pauli vs Hertha Berlin",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
+      "match": "SK Beveren vs KV Mechelen",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
+        "pari": "MOINS DE 2.5 BUTS",
         "cote": 1.83,
-        "indice_fixe": 88
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.62,
-        "lambda_exterieur": 1.88,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": []
+        "lambda_domicile": 0.94,
+        "lambda_exterieur": 1.56,
+        "divergence_pinnacle_public_pct": -20.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE KV MECHELEN",
+            "cote": 5.01,
+            "probabilite_modele": 50.9,
+            "ev_pct": 155.2
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
-      "match": "Les Ulis vs Saint-Ouen-l'Aumône",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-19T12:00:00Z",
+      "match": "Reading vs Leicester City",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.3,
+        "lambda_exterieur": 2.18,
+        "divergence_pinnacle_public_pct": -32.2,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE LEICESTER CITY",
+            "cote": 9.31,
+            "probabilite_modele": 33.7,
+            "ev_pct": 213.9
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.26,
+            "probabilite_modele": 47.9,
+            "ev_pct": 8.4
+          },
+          {
+            "marche": "NUL",
+            "cote": 3.89,
+            "probabilite_modele": 27.8,
+            "ev_pct": 8.2
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Volos FC vs Levadiakos",
+      "competition": "Super League - Greece",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.82,
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.81,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.18,
-        "lambda_exterieur": 1.52,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": []
+        "lambda_domicile": 2.28,
+        "lambda_exterieur": 2.32,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 4.5 BUTS",
+            "cote": 2.44,
+            "probabilite_modele": 49.2,
+            "ev_pct": 20.1
+          },
+          {
+            "marche": "VICTOIRE LEVADIAKOS",
+            "cote": 3.34,
+            "probabilite_modele": 35.1,
+            "ev_pct": 17.3
+          },
+          {
+            "marche": "VICTOIRE VOLOS FC",
+            "cote": 3.32,
+            "probabilite_modele": 33.6,
+            "ev_pct": 11.7
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
-      "match": "Barnsley vs Huddersfield Town",
+      "match": "Leyton Orient vs Notts County",
       "competition": "League 1",
-      "commence_time": "2026-12-19T12:30:00Z",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
-        "pari": "VICTOIRE HUDDERSFIELD TOWN",
+        "pari": "VICTOIRE NOTTS COUNTY",
+        "cote": 1.53,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.38,
+        "lambda_exterieur": 1.34,
+        "divergence_pinnacle_public_pct": 3.2,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 1.5 BUTS",
+            "cote": 2.38,
+            "probabilite_modele": 49.4,
+            "ev_pct": 17.4
+          },
+          {
+            "marche": "VICTOIRE LEYTON ORIENT",
+            "cote": 10.14,
+            "probabilite_modele": 11.3,
+            "ev_pct": 14.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Plymouth Argyle vs Mansfield Town",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE MANSFIELD TOWN",
+        "cote": 1.65,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.78,
+        "lambda_exterieur": 2.86,
+        "divergence_pinnacle_public_pct": 3.7,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE PLYMOUTH ARGYLE",
+            "cote": 7.39,
+            "probabilite_modele": 19.3,
+            "ev_pct": 42.9
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.22,
+            "probabilite_modele": 50.3,
+            "ev_pct": 11.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Middlesbrough vs Portsmouth",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.0 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.8,
+        "lambda_exterieur": 0.92,
+        "divergence_pinnacle_public_pct": -28.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE PORTSMOUTH",
+            "cote": 32.53,
+            "probabilite_modele": 15.3,
+            "ev_pct": 397.1
+          },
+          {
+            "marche": "NUL",
+            "cote": 7.35,
+            "probabilite_modele": 28.0,
+            "ev_pct": 105.9
+          },
+          {
+            "marche": "PLUS DE 2.0 BUTS",
+            "cote": 2.36,
+            "probabilite_modele": 52.6,
+            "ev_pct": 24.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Stockport County FC vs Milton Keynes Dons",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.08,
+        "lambda_exterieur": 0.64,
+        "divergence_pinnacle_public_pct": 3.2,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.36,
+            "probabilite_modele": 52.3,
+            "ev_pct": 23.2
+          },
+          {
+            "marche": "VICTOIRE STOCKPORT COUNTY FC",
+            "cote": 2.22,
+            "probabilite_modele": 45.1,
+            "ev_pct": 0.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Newport County vs Oldham Athletic",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.9,
+        "lambda_exterieur": 0.78,
+        "divergence_pinnacle_public_pct": 1.0,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 1.5 BUTS",
+            "cote": 2.34,
+            "probabilite_modele": 47.6,
+            "ev_pct": 11.5
+          },
+          {
+            "marche": "VICTOIRE OLDHAM ATHLETIC",
+            "cote": 3.9,
+            "probabilite_modele": 27.3,
+            "ev_pct": 6.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wimbledon vs Oxford United",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.54,
+        "lambda_exterieur": 2.2,
+        "divergence_pinnacle_public_pct": 0.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.26,
+            "probabilite_modele": 52.0,
+            "ev_pct": 17.3
+          },
+          {
+            "marche": "VICTOIRE WIMBLEDON",
+            "cote": 16.44,
+            "probabilite_modele": 6.8,
+            "ev_pct": 11.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wigan Athletic vs Peterborough United",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE PETERBOROUGH UNITED",
+        "cote": 1.55,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.82,
+        "lambda_exterieur": 1.84,
+        "divergence_pinnacle_public_pct": 1.5,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.48,
+            "probabilite_modele": 50.2,
+            "ev_pct": 24.8
+          },
+          {
+            "marche": "VICTOIRE WIGAN ATHLETIC",
+            "cote": 8.28,
+            "probabilite_modele": 14.4,
+            "ev_pct": 19.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Port Vale vs Rotherham United",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 2.82,
+        "lambda_exterieur": 0.66,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE ROTHERHAM UNITED",
+            "cote": 22.67,
+            "probabilite_modele": 6.1,
+            "ev_pct": 37.8
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.27,
+            "probabilite_modele": 46.1,
+            "ev_pct": 4.7
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wrexham AFC vs Queens Park Rangers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.0 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.86,
+        "lambda_exterieur": 0.78,
+        "divergence_pinnacle_public_pct": 3.8,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE WREXHAM AFC",
+            "cote": 3.33,
+            "probabilite_modele": 33.1,
+            "ev_pct": 10.0
+          },
+          {
+            "marche": "MOINS DE 1.0 BUTS",
+            "cote": 2.19,
+            "probabilite_modele": 48.5,
+            "ev_pct": 6.2
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Walsall vs Shrewsbury Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 0.58,
+        "divergence_pinnacle_public_pct": 2.1,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 1.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 51.2,
+            "ev_pct": 7.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Swindon Town vs Tranmere Rovers",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.7,
+        "lambda_exterieur": 0.84,
+        "divergence_pinnacle_public_pct": -4.9,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE TRANMERE ROVERS",
+            "cote": 7.63,
+            "probabilite_modele": 17.1,
+            "ev_pct": 30.2
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.4,
+            "probabilite_modele": 47.4,
+            "ev_pct": 13.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Dundee United vs Kilmarnock",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:01:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.6,
+        "lambda_exterieur": 1.08,
+        "divergence_pinnacle_public_pct": -28.7,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE KILMARNOCK",
+            "cote": 14.12,
+            "probabilite_modele": 23.2,
+            "ev_pct": 228.3
+          },
+          {
+            "marche": "NUL",
+            "cote": 4.93,
+            "probabilite_modele": 28.9,
+            "ev_pct": 42.4
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 51.6,
+            "ev_pct": 8.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Norwich City vs Wolverhampton Wanderers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:01:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE WOLVERHAMPTON WANDERERS",
+        "cote": 1.5,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.58,
+        "lambda_exterieur": 3.02,
+        "divergence_pinnacle_public_pct": -26.4,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE WOLVERHAMPTON WANDERERS",
+            "cote": 2.85,
+            "probabilite_modele": 64.6,
+            "ev_pct": 84.0
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "AD Ceuta FC vs SD Eibar",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-19T15:15:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.76,
+        "lambda_exterieur": 2.04,
+        "divergence_pinnacle_public_pct": -0.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.02,
+            "probabilite_modele": 53.7,
+            "ev_pct": 8.5
+          },
+          {
+            "marche": "VICTOIRE AD CEUTA FC",
+            "cote": 9.11,
+            "probabilite_modele": 11.3,
+            "ev_pct": 2.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Valencia vs Espanyol",
+      "competition": "La Liga - Spain",
+      "commence_time": "2026-12-19T15:18:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE ESPANYOL",
+        "cote": 1.54,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.22,
+        "lambda_exterieur": 2.44,
+        "divergence_pinnacle_public_pct": 7.8,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE VALENCIA",
+            "cote": 22.59,
+            "probabilite_modele": 14.7,
+            "ev_pct": 233.2
+          },
+          {
+            "marche": "NUL",
+            "cote": 7.95,
+            "probabilite_modele": 22.2,
+            "ev_pct": 76.8
+          },
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.13,
+            "probabilite_modele": 50.5,
+            "ev_pct": 7.6
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Excelsior vs AZ Alkmaar",
+      "competition": "Dutch Eredivisie",
+      "commence_time": "2026-12-19T15:30:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.0,
+        "lambda_exterieur": 1.52,
+        "divergence_pinnacle_public_pct": 22.1,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE EXCELSIOR",
+            "cote": 3.78,
+            "probabilite_modele": 47.6,
+            "ev_pct": 79.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "SV Meppen vs FC Ingolstadt 04",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-19T15:30:46Z",
+      "modele_a": {
+        "pari": "VICTOIRE FC INGOLSTADT 04",
+        "cote": 1.55,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.84,
+        "lambda_exterieur": 1.82,
+        "divergence_pinnacle_public_pct": 0.5,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.2,
+            "probabilite_modele": 50.4,
+            "ev_pct": 10.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Galatasaray vs Alanyaspor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-19T16:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
         "cote": 1.76,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.4,
-        "lambda_exterieur": 2.2,
-        "divergence_pinnacle_public_pct": 0.9,
+        "lambda_domicile": 3.2,
+        "lambda_exterieur": 0.62,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": []
+      },
+      "pinnacle_disponible": false
+    },
+    {
+      "match": "Empoli vs Sampdoria",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-19T16:17:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.12,
+        "lambda_exterieur": 1.58,
+        "divergence_pinnacle_public_pct": -2.3,
         "value_bets": [
           {
-            "marche": "VICTOIRE BARNSLEY",
-            "cote": 4.42,
-            "probabilite_modele": 23.0,
-            "ev_pct": 1.6
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 1.99,
+            "probabilite_modele": 51.6,
+            "ev_pct": 2.6
           }
         ]
       },
@@ -161,69 +1505,179 @@
       }
     },
     {
-      "match": "Birmingham City vs West Ham United",
-      "competition": "Championship",
-      "commence_time": "2026-12-19T12:30:00Z",
+      "match": "AC Milan vs Como",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-19T17:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.32,
-        "lambda_exterieur": 1.38,
-        "divergence_pinnacle_public_pct": -0.1,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Watford vs Bolton Wanderers",
-      "competition": "Championship",
-      "commence_time": "2026-12-19T12:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.38,
-        "lambda_exterieur": 1.3,
-        "divergence_pinnacle_public_pct": 0.1,
+        "lambda_domicile": 1.34,
+        "lambda_exterieur": 1.34,
+        "divergence_pinnacle_public_pct": -0.0,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 49.9,
-            "ev_pct": 2.7
+            "cote": 2.08,
+            "probabilite_modele": 49.6,
+            "ev_pct": 3.4
           }
         ]
       },
       "pinnacle_disponible": true,
       "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+        "erreur": "quota API-Football du jour épuisé"
       }
     },
     {
-      "match": "Brentford vs Newcastle United",
-      "competition": "EPL",
-      "commence_time": "2026-12-19T12:30:00Z",
+      "match": "Cosne UCS vs Auxerre",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 0.74,
+        "lambda_exterieur": 4.0,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": []
+      },
+      "pinnacle_disponible": false
+    },
+    {
+      "match": "Châteaubriant vs Brest",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.02,
-        "lambda_exterieur": 1.56,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 1.0,
+        "lambda_exterieur": 2.7,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 51.7,
-            "ev_pct": 11.2
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.25,
+            "probabilite_modele": 50.7,
+            "ev_pct": 14.0
           },
           {
-            "marche": "VICTOIRE NEWCASTLE UNITED",
-            "cote": 3.5,
-            "probabilite_modele": 28.8,
-            "ev_pct": 0.6
+            "marche": "VICTOIRE CHÂTEAUBRIANT",
+            "cote": 9.37,
+            "probabilite_modele": 11.2,
+            "ev_pct": 5.0
           }
         ]
       },
       "pinnacle_disponible": true,
       "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+        "erreur": "quota API-Football du jour épuisé"
       }
+    },
+    {
+      "match": "FC Lausanne-Sport vs FC St Gallen",
+      "competition": "Swiss Superleague",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.66,
+        "lambda_exterieur": 1.98,
+        "divergence_pinnacle_public_pct": -0.2,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 2.02,
+            "probabilite_modele": 49.7,
+            "ev_pct": 0.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "quota API-Football du jour épuisé"
+      }
+    },
+    {
+      "match": "Grasshopper Zürich vs FC Luzern",
+      "competition": "Swiss Superleague",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE FC LUZERN",
+        "cote": 1.57,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.3,
+        "lambda_exterieur": 2.4,
+        "divergence_pinnacle_public_pct": -1.4,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.2,
+            "probabilite_modele": 49.4,
+            "ev_pct": 8.7
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "quota API-Football du jour épuisé"
+      }
+    },
+    {
+      "match": "FC Saint-Paul-En-Jarez vs Troyes",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 6.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 2.42,
+        "lambda_exterieur": 4.0,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE FC SAINT-PAUL-EN-JAREZ",
+            "cote": 23.4,
+            "probabilite_modele": 20.1,
+            "ev_pct": 370.6
+          },
+          {
+            "marche": "VICTOIRE TROYES",
+            "cote": 4.62,
+            "probabilite_modele": 64.2,
+            "ev_pct": 196.9
+          },
+          {
+            "marche": "NUL",
+            "cote": 11.25,
+            "probabilite_modele": 13.4,
+            "ev_pct": 51.0
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "quota API-Football du jour épuisé"
+      }
+    },
+    {
+      "match": "Lannion FC vs Le Mans FC",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.42,
+        "lambda_exterieur": 3.14,
+        "divergence_pinnacle_public_pct": 0.9,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
     }
   ]
 }
