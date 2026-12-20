@@ -1,241 +1,8 @@
 {
-  "generated_at": "2026-12-19T20:42:59.478495+00:00",
+  "generated_at": "2026-12-20T02:52:53.545650+00:00",
   "erreur": null,
-  "nb_matchs": 17,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "VfL Bochum vs 1. FC Magdeburg",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T19:30:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.3,
-        "lambda_exterieur": 1.24,
-        "divergence_pinnacle_public_pct": 19.8,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE VFL BOCHUM",
-            "cote": 7.41,
-            "probabilite_modele": 35.0,
-            "ev_pct": 159.4
-          },
-          {
-            "marche": "NUL",
-            "cote": 3.42,
-            "probabilite_modele": 33.2,
-            "ev_pct": 13.5
-          },
-          {
-            "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.31,
-            "probabilite_modele": 49.1,
-            "ev_pct": 13.5
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "AS Roma vs Juventus",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 0.72,
-        "lambda_exterieur": 2.92,
-        "divergence_pinnacle_public_pct": -0.8,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Charleroi vs Genk",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.78,
-        "lambda_exterieur": 1.68,
-        "divergence_pinnacle_public_pct": 0.3,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE CHARLEROI",
-            "cote": 2.68,
-            "probabilite_modele": 37.5,
-            "ev_pct": 0.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Lommel SK vs RAAL La Louvière",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.9,
-        "lambda_exterieur": 1.74,
-        "divergence_pinnacle_public_pct": -0.4,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.01,
-            "probabilite_modele": 51.2,
-            "ev_pct": 3.2
-          },
-          {
-            "marche": "VICTOIRE RAAL LA LOUVIÈRE",
-            "cote": 3.26,
-            "probabilite_modele": 31.5,
-            "ev_pct": 2.6
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "La Saint-Pierre Milizac vs Paris Saint Germain",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-19T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 0.44,
-        "lambda_exterieur": 4.0,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "NUL",
-            "cote": 33.25,
-            "probabilite_modele": 4.4,
-            "ev_pct": 45.3
-          },
-          {
-            "marche": "PLUS DE 4.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 46.9,
-            "ev_pct": 0.6
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Almería vs Real Valladolid CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-19T20:01:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 4.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 0.86,
-        "lambda_exterieur": 4.0,
-        "divergence_pinnacle_public_pct": -0.4,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "FC Utrecht vs Heerenveen",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-19T20:03:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 85
-      },
-      "modele_b": {
-        "lambda_domicile": 0.82,
-        "lambda_exterieur": 0.98,
-        "divergence_pinnacle_public_pct": 0.3,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 1.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 46.7,
-            "ev_pct": 0.2
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Barcelona vs Real Sociedad",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-19T20:04:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 3.46,
-        "lambda_exterieur": 0.23,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 49.7,
-            "ev_pct": 2.5
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Arouca vs Casa Pia",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-19T20:32:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.96,
-        "lambda_exterieur": 1.62,
-        "divergence_pinnacle_public_pct": 14.9,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE AROUCA",
-            "cote": 3.33,
-            "probabilite_modele": 44.4,
-            "ev_pct": 48.1
-          },
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.05,
-            "probabilite_modele": 48.7,
-            "ev_pct": 0.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Adelaide United vs Newcastle Jets FC",
       "competition": "A-League",
@@ -244,13 +11,13 @@
       "modele_b": {
         "lambda_domicile": 1.96,
         "lambda_exterieur": 1.76,
-        "divergence_pinnacle_public_pct": 1.1,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
             "cote": 2.08,
             "probabilite_modele": 48.9,
-            "ev_pct": 1.6
+            "ev_pct": 1.8
           }
         ]
       },
@@ -267,7 +34,7 @@
       "modele_b": {
         "lambda_domicile": 1.34,
         "lambda_exterieur": 1.34,
-        "divergence_pinnacle_public_pct": 0.6,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -277,20 +44,20 @@
       "competition": "Dutch Eredivisie",
       "commence_time": "2026-12-20T11:15:00Z",
       "modele_a": {
-        "pari": "VICTOIRE NEC NIJMEGEN",
-        "cote": 1.47,
-        "indice_fixe": 84
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 2.42,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.6,
+        "lambda_domicile": 2.38,
+        "lambda_exterieur": 1.16,
+        "divergence_pinnacle_public_pct": -0.4,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.01,
-            "probabilite_modele": 52.1,
-            "ev_pct": 4.7
+            "cote": 2.0,
+            "probabilite_modele": 52.6,
+            "ev_pct": 5.4
           }
         ]
       },
@@ -305,9 +72,9 @@
       "commence_time": "2026-12-20T11:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.52,
+        "lambda_domicile": 1.54,
         "lambda_exterieur": 1.16,
-        "divergence_pinnacle_public_pct": 1.2,
+        "divergence_pinnacle_public_pct": 1.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -318,13 +85,13 @@
       "commence_time": "2026-12-20T12:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE CELTIC",
-        "cote": 1.49,
-        "indice_fixe": 84
+        "cote": 1.5,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.24,
-        "lambda_exterieur": 2.5,
-        "divergence_pinnacle_public_pct": 0.1,
+        "lambda_domicile": 1.2,
+        "lambda_exterieur": 2.46,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -341,7 +108,7 @@
       "modele_b": {
         "lambda_domicile": 2.12,
         "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": -0.0,
+        "divergence_pinnacle_public_pct": 0.6,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -352,15 +119,15 @@
       "commence_time": "2026-12-20T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.0,
+        "lambda_domicile": 1.98,
         "lambda_exterieur": 1.72,
-        "divergence_pinnacle_public_pct": 0.5,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
             "cote": 2.1,
-            "probabilite_modele": 48.8,
-            "ev_pct": 2.6
+            "probabilite_modele": 49.1,
+            "ev_pct": 3.2
           }
         ]
       },
@@ -380,11 +147,21 @@
       },
       "modele_b": {
         "lambda_domicile": 1.88,
-        "lambda_exterieur": 1.84,
-        "divergence_pinnacle_public_pct": 0.1,
-        "value_bets": []
+        "lambda_exterieur": 1.88,
+        "divergence_pinnacle_public_pct": -0.3,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.5 BUTS",
+            "cote": 1.93,
+            "probabilite_modele": 52.1,
+            "ev_pct": 0.7
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     }
   ]
 }
