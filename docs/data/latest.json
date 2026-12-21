@@ -1,81 +1,40 @@
 {
-  "generated_at": "2026-12-21T03:10:30.246758+00:00",
+  "generated_at": "2026-12-21T13:50:11.851814+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Macarthur FC vs Central Coast Mariners",
-      "competition": "A-League",
-      "commence_time": "2026-12-21T08:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 2.12,
-        "lambda_exterieur": 1.36,
-        "divergence_pinnacle_public_pct": 0.1,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 1.88,
-            "probabilite_modele": 53.6,
-            "ev_pct": 0.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Al-Riyadh vs Al-Hilal",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-21T14:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.81,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 0.44,
-        "lambda_exterieur": 3.12,
-        "divergence_pinnacle_public_pct": -0.8,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.0,
-            "probabilite_modele": 52.5,
-            "ev_pct": 4.8
-          }
-        ]
+        "lambda_domicile": 0.48,
+        "lambda_exterieur": 3.08,
+        "divergence_pinnacle_public_pct": 0.1,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
       "match": "Al-Ittihad vs Al-Shabab",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.94,
+        "lambda_domicile": 2.0,
         "lambda_exterieur": 1.6,
-        "divergence_pinnacle_public_pct": -0.2,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 47.5,
-            "ev_pct": 0.8
+            "cote": 2.1,
+            "probabilite_modele": 48.8,
+            "ev_pct": 2.6
           }
         ]
       },
@@ -89,20 +48,20 @@
       "competition": "Eliteserien - Norway",
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
+        "pari": "VICTOIRE HAMKAM",
+        "cote": 1.52,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.28,
-        "lambda_exterieur": 1.3,
+        "lambda_domicile": 2.4,
+        "lambda_exterieur": 1.24,
         "divergence_pinnacle_public_pct": 2.5,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.21,
-            "probabilite_modele": 48.2,
-            "ev_pct": 6.5
+            "marche": "PLUS DE 3.25 BUTS",
+            "cote": 2.14,
+            "probabilite_modele": 49.3,
+            "ev_pct": 5.4
           }
         ]
       },
@@ -117,19 +76,19 @@
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE TRABZONSPOR",
-        "cote": 1.51,
+        "cote": 1.55,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.92,
-        "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": -0.3,
+        "lambda_domicile": 1.82,
+        "lambda_exterieur": 0.78,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.13,
-            "probabilite_modele": 48.5,
-            "ev_pct": 3.4
+            "cote": 2.08,
+            "probabilite_modele": 51.9,
+            "ev_pct": 7.9
           }
         ]
       },
@@ -142,21 +101,17 @@
       "match": "VfL Wolfsburg vs Union Berlin",
       "competition": "Frauen-Bundesliga",
       "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82
-      },
+      "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.82,
-        "lambda_exterieur": 0.78,
-        "divergence_pinnacle_public_pct": -0.6,
+        "lambda_domicile": 2.86,
+        "lambda_exterieur": 0.82,
+        "divergence_pinnacle_public_pct": -0.4,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 48.5,
-            "ev_pct": 1.9
+            "cote": 2.34,
+            "probabilite_modele": 50.1,
+            "ev_pct": 17.0
           }
         ]
       },
@@ -169,17 +124,21 @@
       "match": "Rio Ave FC vs Benfica",
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-21T18:45:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 4.0 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 0.58,
-        "lambda_exterieur": 3.08,
-        "divergence_pinnacle_public_pct": 0.0,
+        "lambda_domicile": 0.82,
+        "lambda_exterieur": 3.74,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.27,
-            "probabilite_modele": 50.3,
-            "ev_pct": 14.0
+            "marche": "MOINS DE 4.0 BUTS",
+            "cote": 2.44,
+            "probabilite_modele": 51.9,
+            "ev_pct": 26.8
           }
         ]
       },
@@ -194,12 +153,35 @@
       "commence_time": "2026-12-21T19:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.34,
-        "lambda_exterieur": 1.32,
-        "divergence_pinnacle_public_pct": 0.6,
+        "lambda_domicile": 1.3,
+        "lambda_exterieur": 1.38,
+        "divergence_pinnacle_public_pct": -0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
+    },
+    {
+      "match": "Chelsea vs Aston Villa",
+      "competition": "EPL",
+      "commence_time": "2026-12-21T20:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 2.04,
+        "lambda_exterieur": 1.6,
+        "divergence_pinnacle_public_pct": 0.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.0 BUTS",
+            "cote": 2.14,
+            "probabilite_modele": 49.8,
+            "ev_pct": 6.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     }
   ]
 }
