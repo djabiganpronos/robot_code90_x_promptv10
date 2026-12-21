@@ -1,193 +1,27 @@
 {
-  "generated_at": "2026-12-20T20:55:24.012550+00:00",
+  "generated_at": "2026-12-21T03:10:30.246758+00:00",
   "erreur": null,
-  "nb_matchs": 14,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "PSV Eindhoven vs FC Zwolle",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-20T19:02:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.54,
-        "indice_fixe": 88
-      },
-      "modele_b": {
-        "lambda_domicile": 1.78,
-        "lambda_exterieur": 0.05,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 1.5 BUTS",
-            "cote": 11.63,
-            "probabilite_modele": 46.3,
-            "ev_pct": 438.6
-          },
-          {
-            "marche": "NUL",
-            "cote": 25.8,
-            "probabilite_modele": 17.5,
-            "ev_pct": 351.5
-          },
-          {
-            "marche": "VICTOIRE FC ZWOLLE",
-            "cote": 301.1,
-            "probabilite_modele": 0.9,
-            "ev_pct": 158.7
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Atalanta BC vs Napoli",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-20T19:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE NAPOLI",
-        "cote": 1.56,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.66,
-        "lambda_exterieur": 2.94,
-        "divergence_pinnacle_public_pct": 0.7,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE ATALANTA BC",
-            "cote": 6.74,
-            "probabilite_modele": 17.0,
-            "ev_pct": 14.9
-          },
-          {
-            "marche": "MOINS DE 4.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 50.7,
-            "ev_pct": 6.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Deportivo La Coruña vs Real Madrid",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-20T20:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 0.29,
-        "lambda_exterieur": 2.48,
-        "divergence_pinnacle_public_pct": -0.7,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.16,
-            "probabilite_modele": 47.8,
-            "ev_pct": 3.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "RC Lens vs US Reipertswiller",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.5 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 82
-      },
-      "modele_b": {
-        "lambda_domicile": 4.0,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": null,
-        "value_bets": [
-          {
-            "marche": "VICTOIRE US REIPERTSWILLER",
-            "cote": 150.0,
-            "probabilite_modele": 5.8,
-            "ev_pct": 776.4
-          }
-        ]
-      },
-      "pinnacle_disponible": false,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "CD Castellón vs Granada CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-20T20:01:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE CD CASTELLÓN",
-        "cote": 1.66,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.22,
-        "lambda_exterieur": 0.42,
-        "divergence_pinnacle_public_pct": 2.2,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
-    {
-      "match": "Santa Clara vs Vitória SC",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-20T20:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 0.96,
-        "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": 0.5,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 1.5 BUTS",
-            "cote": 2.13,
-            "probabilite_modele": 47.1,
-            "ev_pct": 0.4
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Macarthur FC vs Central Coast Mariners",
       "competition": "A-League",
       "commence_time": "2026-12-21T08:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
+        "pari": "MOINS DE 3.0 BUTS",
         "cote": 1.83,
-        "indice_fixe": 78
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 2.26,
-        "lambda_exterieur": 1.52,
-        "divergence_pinnacle_public_pct": -0.5,
+        "lambda_domicile": 2.12,
+        "lambda_exterieur": 1.36,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": [
           {
-            "marche": "PLUS DE 3.0 BUTS",
-            "cote": 1.92,
-            "probabilite_modele": 52.7,
-            "ev_pct": 1.3
+            "marche": "MOINS DE 3.0 BUTS",
+            "cote": 1.88,
+            "probabilite_modele": 53.6,
+            "ev_pct": 0.8
           }
         ]
       },
@@ -202,19 +36,19 @@
       "commence_time": "2026-12-21T14:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.84,
+        "cote": 1.83,
         "indice_fixe": 82
       },
       "modele_b": {
         "lambda_domicile": 0.44,
-        "lambda_exterieur": 3.14,
-        "divergence_pinnacle_public_pct": -1.0,
+        "lambda_exterieur": 3.12,
+        "divergence_pinnacle_public_pct": -0.8,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.01,
-            "probabilite_modele": 52.1,
-            "ev_pct": 4.7
+            "cote": 2.0,
+            "probabilite_modele": 52.5,
+            "ev_pct": 4.8
           }
         ]
       },
@@ -235,13 +69,13 @@
       "modele_b": {
         "lambda_domicile": 1.94,
         "lambda_exterieur": 1.6,
-        "divergence_pinnacle_public_pct": -0.4,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.13,
+            "cote": 2.12,
             "probabilite_modele": 47.5,
-            "ev_pct": 1.2
+            "ev_pct": 0.8
           }
         ]
       },
@@ -260,15 +94,15 @@
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 2.26,
+        "lambda_domicile": 2.28,
         "lambda_exterieur": 1.3,
-        "divergence_pinnacle_public_pct": 2.1,
+        "divergence_pinnacle_public_pct": 2.5,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
             "cote": 2.21,
-            "probabilite_modele": 47.9,
-            "ev_pct": 5.9
+            "probabilite_modele": 48.2,
+            "ev_pct": 6.5
           }
         ]
       },
@@ -287,15 +121,15 @@
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.94,
+        "lambda_domicile": 1.92,
         "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": -0.6,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.18,
-            "probabilite_modele": 47.9,
-            "ev_pct": 4.3
+            "cote": 2.13,
+            "probabilite_modele": 48.5,
+            "ev_pct": 3.4
           }
         ]
       },
@@ -322,7 +156,7 @@
             "marche": "PLUS DE 3.5 BUTS",
             "cote": 2.1,
             "probabilite_modele": 48.5,
-            "ev_pct": 2.1
+            "ev_pct": 1.9
           }
         ]
       },
@@ -338,14 +172,14 @@
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 0.58,
-        "lambda_exterieur": 3.04,
-        "divergence_pinnacle_public_pct": 0.1,
+        "lambda_exterieur": 3.08,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.26,
-            "probabilite_modele": 51.1,
-            "ev_pct": 15.7
+            "cote": 2.27,
+            "probabilite_modele": 50.3,
+            "ev_pct": 14.0
           }
         ]
       },
