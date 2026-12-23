@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-23T12:53:11.423182+00:00",
+  "generated_at": "2026-12-23T22:25:16.793992+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Olympiakos Piraeus vs AEK Athens",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-23T18:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.62,
-        "lambda_exterieur": 1.04,
-        "divergence_pinnacle_public_pct": 0.9,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
-    },
     {
       "match": "Western Sydney Wanderers vs Newcastle Jets FC",
       "competition": "A-League",
@@ -23,12 +10,12 @@
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
         "cote": 1.83,
-        "indice_fixe": 78
+        "indice_fixe": 85
       },
       "modele_b": {
         "lambda_domicile": 2.34,
         "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": 0.8,
+        "divergence_pinnacle_public_pct": 1.2,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
@@ -49,9 +36,9 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.5,
+        "lambda_domicile": 1.52,
         "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.7,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -63,7 +50,7 @@
       "modele_a": {
         "pari": "PLUS DE 3.0 BUTS",
         "cote": 1.84,
-        "indice_fixe": 78
+        "indice_fixe": 85
       },
       "modele_b": {
         "lambda_domicile": 1.98,
@@ -74,7 +61,7 @@
             "marche": "MOINS DE 3.0 BUTS",
             "cote": 2.11,
             "probabilite_modele": 48.3,
-            "ev_pct": 2.0
+            "ev_pct": 1.7
           }
         ]
       },
@@ -95,13 +82,13 @@
       "modele_b": {
         "lambda_domicile": 2.52,
         "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.9,
+        "divergence_pinnacle_public_pct": 0.4,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
             "cote": 2.02,
             "probabilite_modele": 51.4,
-            "ev_pct": 3.9
+            "ev_pct": 3.8
           }
         ]
       },
@@ -118,7 +105,7 @@
       "modele_b": {
         "lambda_domicile": 1.2,
         "lambda_exterieur": 1.5,
-        "divergence_pinnacle_public_pct": 0.2,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -137,7 +124,7 @@
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.05,
             "probabilite_modele": 50.0,
-            "ev_pct": 2.4
+            "ev_pct": 2.7
           }
         ]
       },
@@ -151,17 +138,44 @@
       "competition": "League 2",
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.79,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.8,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.62,
+        "lambda_domicile": 1.6,
         "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.9,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
+    },
+    {
+      "match": "Barnet vs Colchester United",
+      "competition": "League 2",
+      "commence_time": "2026-12-26T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.86,
+        "lambda_exterieur": 0.86,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.11,
+            "probabilite_modele": 48.8,
+            "ev_pct": 2.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     }
   ]
 }
