@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:57:33.442618+00:00",
+  "generated_at": "2026-12-24T22:20:48.649482+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,7 +9,7 @@
       "commence_time": "2026-12-26T08:40:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.84,
         "indice_fixe": 85
       },
       "modele_b": {
@@ -36,9 +36,9 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.48,
-        "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 1.52,
+        "lambda_exterieur": 1.2,
+        "divergence_pinnacle_public_pct": 0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -48,20 +48,20 @@
       "competition": "Championship",
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
+        "pari": "MOINS DE 3.0 BUTS",
         "cote": 1.84,
-        "indice_fixe": 85
+        "indice_fixe": 88
       },
       "modele_b": {
-        "lambda_domicile": 1.98,
-        "lambda_exterieur": 1.76,
-        "divergence_pinnacle_public_pct": -0.3,
+        "lambda_domicile": 1.88,
+        "lambda_exterieur": 1.66,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 48.3,
-            "ev_pct": 1.7
+            "cote": 2.14,
+            "probabilite_modele": 52.4,
+            "ev_pct": 12.2
           }
         ]
       },
@@ -76,19 +76,19 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
         "pari": "VICTOIRE CLUB BRUGGE",
-        "cote": 1.38,
+        "cote": 1.35,
         "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 2.54,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.6,
+        "lambda_domicile": 2.6,
+        "lambda_exterieur": 1.06,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.03,
-            "probabilite_modele": 51.1,
-            "ev_pct": 3.5
+            "cote": 2.07,
+            "probabilite_modele": 50.3,
+            "ev_pct": 4.0
           }
         ]
       },
@@ -105,7 +105,7 @@
       "modele_b": {
         "lambda_domicile": 1.2,
         "lambda_exterieur": 1.5,
-        "divergence_pinnacle_public_pct": 0.2,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -118,13 +118,13 @@
       "modele_b": {
         "lambda_domicile": 1.4,
         "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": 0.6,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.05,
+            "cote": 2.06,
             "probabilite_modele": 50.0,
-            "ev_pct": 2.7
+            "ev_pct": 3.0
           }
         ]
       },
@@ -156,19 +156,19 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
+        "cote": 1.81,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.86,
-        "lambda_exterieur": 0.86,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 1.96,
+        "lambda_exterieur": 0.82,
+        "divergence_pinnacle_public_pct": 1.8,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 48.8,
-            "ev_pct": 3.0
+            "cote": 2.13,
+            "probabilite_modele": 47.5,
+            "ev_pct": 1.4
           }
         ]
       },
