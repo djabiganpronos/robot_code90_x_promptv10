@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:09:36.483923+00:00",
+  "generated_at": "2026-12-24T12:57:33.442618+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -19,9 +19,9 @@
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.13,
+            "cote": 2.14,
             "probabilite_modele": 47.7,
-            "ev_pct": 1.7
+            "ev_pct": 1.9
           }
         ]
       },
@@ -36,9 +36,9 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.52,
+        "lambda_domicile": 1.48,
         "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.9,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -76,19 +76,19 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
         "pari": "VICTOIRE CLUB BRUGGE",
-        "cote": 1.39,
+        "cote": 1.38,
         "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 2.52,
+        "lambda_domicile": 2.54,
         "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.4,
+        "divergence_pinnacle_public_pct": 0.6,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 51.4,
-            "ev_pct": 3.9
+            "cote": 2.03,
+            "probabilite_modele": 51.1,
+            "ev_pct": 3.5
           }
         ]
       },
@@ -105,7 +105,7 @@
       "modele_b": {
         "lambda_domicile": 1.2,
         "lambda_exterieur": 1.5,
-        "divergence_pinnacle_public_pct": 0.3,
+        "divergence_pinnacle_public_pct": 0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -145,7 +145,7 @@
       "modele_b": {
         "lambda_domicile": 1.6,
         "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.4,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -168,7 +168,7 @@
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.11,
             "probabilite_modele": 48.8,
-            "ev_pct": 3.1
+            "ev_pct": 3.0
           }
         ]
       },
