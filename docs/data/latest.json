@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:50:31.398706+00:00",
+  "generated_at": "2026-12-25T22:18:25.452540+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -8,20 +8,20 @@
       "competition": "A-League",
       "commence_time": "2026-12-26T08:40:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 85
+        "pari": "VICTOIRE WESTERN SYDNEY WANDERERS",
+        "cote": 1.75,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.34,
-        "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": 1.2,
+        "lambda_domicile": 2.3,
+        "lambda_exterieur": 1.48,
+        "divergence_pinnacle_public_pct": 0.4,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 47.7,
-            "ev_pct": 1.2
+            "cote": 2.16,
+            "probabilite_modele": 47.8,
+            "ev_pct": 3.3
           }
         ]
       },
@@ -38,7 +38,7 @@
       "modele_b": {
         "lambda_domicile": 1.52,
         "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.4,
+        "divergence_pinnacle_public_pct": -0.2,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -53,15 +53,15 @@
         "indice_fixe": 88
       },
       "modele_b": {
-        "lambda_domicile": 1.88,
+        "lambda_domicile": 1.86,
         "lambda_exterieur": 1.66,
         "divergence_pinnacle_public_pct": 0.1,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 52.5,
-            "ev_pct": 12.6
+            "cote": 2.14,
+            "probabilite_modele": 52.8,
+            "ev_pct": 12.9
           }
         ]
       },
@@ -76,15 +76,15 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.64,
-        "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": 1.6,
+        "lambda_domicile": 2.6,
+        "lambda_exterieur": 1.0,
+        "divergence_pinnacle_public_pct": 1.5,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.08,
-            "probabilite_modele": 50.1,
-            "ev_pct": 4.4
+            "cote": 2.05,
+            "probabilite_modele": 51.5,
+            "ev_pct": 5.7
           }
         ]
       },
@@ -100,8 +100,8 @@
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 1.18,
-        "lambda_exterieur": 1.5,
-        "divergence_pinnacle_public_pct": -0.0,
+        "lambda_exterieur": 1.46,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -112,15 +112,15 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.4,
-        "lambda_exterieur": 1.26,
+        "lambda_domicile": 1.42,
+        "lambda_exterieur": 1.28,
         "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 50.1,
-            "ev_pct": 3.4
+            "cote": 2.07,
+            "probabilite_modele": 49.2,
+            "ev_pct": 1.9
           }
         ]
       },
@@ -141,7 +141,7 @@
       "modele_b": {
         "lambda_domicile": 1.6,
         "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.3,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -152,13 +152,13 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.81,
+        "cote": 1.82,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.96,
         "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": 0.7,
+        "divergence_pinnacle_public_pct": 1.0,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
