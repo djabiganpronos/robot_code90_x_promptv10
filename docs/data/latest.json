@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:53:43.969922+00:00",
+  "generated_at": "2026-12-25T12:50:31.398706+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,19 +9,19 @@
       "commence_time": "2026-12-26T08:40:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.84,
+        "cote": 1.85,
         "indice_fixe": 85
       },
       "modele_b": {
-        "lambda_domicile": 2.36,
-        "lambda_exterieur": 1.42,
-        "divergence_pinnacle_public_pct": 1.9,
+        "lambda_domicile": 2.34,
+        "lambda_exterieur": 1.44,
+        "divergence_pinnacle_public_pct": 1.2,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.14,
+            "cote": 2.12,
             "probabilite_modele": 47.7,
-            "ev_pct": 1.9
+            "ev_pct": 1.2
           }
         ]
       },
@@ -38,7 +38,7 @@
       "modele_b": {
         "lambda_domicile": 1.52,
         "lambda_exterieur": 1.18,
-        "divergence_pinnacle_public_pct": 0.1,
+        "divergence_pinnacle_public_pct": 0.4,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -55,13 +55,13 @@
       "modele_b": {
         "lambda_domicile": 1.88,
         "lambda_exterieur": 1.66,
-        "divergence_pinnacle_public_pct": -0.1,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
             "cote": 2.15,
-            "probabilite_modele": 52.4,
-            "ev_pct": 12.5
+            "probabilite_modele": 52.5,
+            "ev_pct": 12.6
           }
         ]
       },
@@ -77,14 +77,14 @@
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 2.64,
-        "lambda_exterieur": 1.04,
-        "divergence_pinnacle_public_pct": 1.5,
+        "lambda_exterieur": 1.02,
+        "divergence_pinnacle_public_pct": 1.6,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
             "cote": 2.08,
-            "probabilite_modele": 49.9,
-            "ev_pct": 3.8
+            "probabilite_modele": 50.1,
+            "ev_pct": 4.4
           }
         ]
       },
@@ -99,9 +99,9 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.2,
+        "lambda_domicile": 1.18,
         "lambda_exterieur": 1.5,
-        "divergence_pinnacle_public_pct": 0.3,
+        "divergence_pinnacle_public_pct": -0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -114,13 +114,13 @@
       "modele_b": {
         "lambda_domicile": 1.4,
         "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": 0.6,
+        "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.06,
             "probabilite_modele": 50.1,
-            "ev_pct": 3.3
+            "ev_pct": 3.4
           }
         ]
       },
@@ -158,13 +158,13 @@
       "modele_b": {
         "lambda_domicile": 1.96,
         "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": 1.6,
+        "divergence_pinnacle_public_pct": 0.7,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.14,
             "probabilite_modele": 47.5,
-            "ev_pct": 1.4
+            "ev_pct": 1.8
           }
         ]
       },
