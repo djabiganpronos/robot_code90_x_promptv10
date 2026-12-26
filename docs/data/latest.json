@@ -1,40 +1,77 @@
 {
-  "generated_at": "2026-12-26T12:07:57.578378+00:00",
+  "generated_at": "2026-12-26T21:13:40.107254+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 11,
   "matchs": [
     {
-      "match": "Aston Villa vs Leeds United",
-      "competition": "EPL",
-      "commence_time": "2026-12-26T12:30:00Z",
+      "match": "RAAL La Louvière vs SK Beveren",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-26T19:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.81,
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 0.17,
+        "lambda_exterieur": 1.4,
+        "divergence_pinnacle_public_pct": 0.5,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 1.5 BUTS",
+            "cote": 1.97,
+            "probabilite_modele": 53.9,
+            "ev_pct": 5.9
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Standard Liege vs Union Saint-Gilloise",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-26T19:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.76,
         "indice_fixe": 85
       },
       "modele_b": {
-        "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.22,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 0.17,
+        "lambda_exterieur": 0.7,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
     },
     {
-      "match": "Bolton Wanderers vs Burnley",
-      "competition": "Championship",
-      "commence_time": "2026-12-26T12:30:00Z",
-      "modele_a": null,
+      "match": "Newcastle United vs Manchester City",
+      "competition": "EPL",
+      "commence_time": "2026-12-26T20:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE MANCHESTER CITY",
+        "cote": 1.39,
+        "indice_fixe": 84
+      },
       "modele_b": {
-        "lambda_domicile": 1.96,
-        "lambda_exterieur": 1.76,
-        "divergence_pinnacle_public_pct": -0.2,
+        "lambda_domicile": 1.5,
+        "lambda_exterieur": 3.16,
+        "divergence_pinnacle_public_pct": 0.4,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 48.4,
-            "ev_pct": 2.4
+            "marche": "VICTOIRE NEWCASTLE UNITED",
+            "cote": 10.24,
+            "probabilite_modele": 12.3,
+            "ev_pct": 25.8
+          },
+          {
+            "marche": "PLUS DE 4.5 BUTS",
+            "cote": 2.03,
+            "probabilite_modele": 50.3,
+            "ev_pct": 2.2
           }
         ]
       },
@@ -44,66 +81,130 @@
       }
     },
     {
-      "match": "Club Brugge vs Charleroi",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-26T12:30:00Z",
+      "match": "Melbourne City vs Auckland FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-27T07:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.64,
-        "lambda_exterieur": 0.98,
-        "divergence_pinnacle_public_pct": 1.9,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 51.0,
-            "ev_pct": 5.3
-          }
-        ]
+        "lambda_domicile": 1.58,
+        "lambda_exterieur": 1.16,
+        "divergence_pinnacle_public_pct": -0.1,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
-      "match": "Sheffield United vs Middlesbrough",
-      "competition": "Championship",
-      "commence_time": "2026-12-26T12:30:00Z",
-      "modele_a": null,
+      "match": "Adelaide United vs Central Coast Mariners",
+      "competition": "A-League",
+      "commence_time": "2026-12-27T09:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE ADELAIDE UNITED",
+        "cote": 1.8,
+        "indice_fixe": 78
+      },
       "modele_b": {
-        "lambda_domicile": 1.12,
-        "lambda_exterieur": 1.54,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 50.4,
-            "ev_pct": 1.7
-          }
-        ]
+        "lambda_domicile": 2.22,
+        "lambda_exterieur": 1.48,
+        "divergence_pinnacle_public_pct": 0.0,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
-      "match": "St Johnstone vs Aberdeen",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-26T15:00:00Z",
+      "match": "Modena vs Palermo",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T11:30:00Z",
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 1.44,
-        "lambda_exterieur": 1.22,
+        "lambda_exterieur": 1.18,
+        "divergence_pinnacle_public_pct": -0.7,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Hearts vs Hibernian",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-27T12:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.78,
+        "lambda_exterieur": 0.82,
+        "divergence_pinnacle_public_pct": 0.1,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Anderlecht vs Sint Truiden",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-27T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.25 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 2.22,
+        "lambda_exterieur": 1.56,
+        "divergence_pinnacle_public_pct": 0.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 3.25 BUTS",
+            "cote": 2.09,
+            "probabilite_modele": 52.5,
+            "ev_pct": 9.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Arezzo vs Vicenza",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.46,
+        "lambda_exterieur": 1.12,
+        "divergence_pinnacle_public_pct": 1.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.1,
+            "probabilite_modele": 48.4,
+            "ev_pct": 1.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Cremonese vs Ascoli",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.58,
+        "lambda_exterieur": 1.1,
         "divergence_pinnacle_public_pct": 1.0,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 50.2,
-            "ev_pct": 3.4
+            "cote": 2.05,
+            "probabilite_modele": 49.9,
+            "ev_pct": 2.6
           }
         ]
       },
@@ -113,20 +214,20 @@
       }
     },
     {
-      "match": "Tranmere Rovers vs Accrington Stanley",
-      "competition": "League 2",
-      "commence_time": "2026-12-26T15:00:00Z",
+      "match": "Virtus Entella vs Benevento",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.54,
-        "lambda_exterieur": 1.08,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 1.14,
+        "lambda_exterieur": 1.52,
+        "divergence_pinnacle_public_pct": -1.4,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 1.99,
-            "probabilite_modele": 51.2,
-            "ev_pct": 2.0
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.05,
+            "probabilite_modele": 50.5,
+            "ev_pct": 3.5
           }
         ]
       },
@@ -134,46 +235,6 @@
       "modele_c": {
         "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
       }
-    },
-    {
-      "match": "Barnet vs Colchester United",
-      "competition": "League 2",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.9,
-        "lambda_exterieur": 0.84,
-        "divergence_pinnacle_public_pct": 0.4,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 48.3,
-            "ev_pct": 3.8
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Mansfield Town vs Barnsley",
-      "competition": "League 1",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 2.1,
-        "lambda_exterieur": 1.62,
-        "divergence_pinnacle_public_pct": 0.3,
-        "value_bets": []
-      },
-      "pinnacle_disponible": true
     }
   ]
 }
