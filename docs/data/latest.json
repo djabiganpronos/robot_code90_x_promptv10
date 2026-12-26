@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:18:25.452540+00:00",
+  "generated_at": "2026-12-26T03:52:03.882872+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -8,20 +8,20 @@
       "competition": "A-League",
       "commence_time": "2026-12-26T08:40:00Z",
       "modele_a": {
-        "pari": "VICTOIRE WESTERN SYDNEY WANDERERS",
-        "cote": 1.75,
-        "indice_fixe": 78
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 88
       },
       "modele_b": {
-        "lambda_domicile": 2.3,
-        "lambda_exterieur": 1.48,
-        "divergence_pinnacle_public_pct": 0.4,
+        "lambda_domicile": 2.2,
+        "lambda_exterieur": 1.36,
+        "divergence_pinnacle_public_pct": 1.0,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
             "cote": 2.16,
-            "probabilite_modele": 47.8,
-            "ev_pct": 3.3
+            "probabilite_modele": 52.5,
+            "ev_pct": 13.4
           }
         ]
       },
@@ -34,10 +34,14 @@
       "match": "Aston Villa vs Leeds United",
       "competition": "EPL",
       "commence_time": "2026-12-26T12:30:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 85
+      },
       "modele_b": {
-        "lambda_domicile": 1.52,
-        "lambda_exterieur": 1.18,
+        "lambda_domicile": 1.56,
+        "lambda_exterieur": 1.2,
         "divergence_pinnacle_public_pct": -0.2,
         "value_bets": []
       },
@@ -47,21 +51,17 @@
       "match": "Bolton Wanderers vs Burnley",
       "competition": "Championship",
       "commence_time": "2026-12-26T12:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 88
-      },
+      "modele_a": null,
       "modele_b": {
         "lambda_domicile": 1.86,
-        "lambda_exterieur": 1.66,
-        "divergence_pinnacle_public_pct": 0.1,
+        "lambda_exterieur": 1.68,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": [
           {
             "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.14,
-            "probabilite_modele": 52.8,
-            "ev_pct": 12.9
+            "cote": 2.16,
+            "probabilite_modele": 52.4,
+            "ev_pct": 13.2
           }
         ]
       },
@@ -76,15 +76,15 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 2.6,
+        "lambda_domicile": 2.64,
         "lambda_exterieur": 1.0,
         "divergence_pinnacle_public_pct": 1.5,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.05,
-            "probabilite_modele": 51.5,
-            "ev_pct": 5.7
+            "cote": 2.04,
+            "probabilite_modele": 50.8,
+            "ev_pct": 3.7
           }
         ]
       },
@@ -99,9 +99,9 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.18,
-        "lambda_exterieur": 1.46,
-        "divergence_pinnacle_public_pct": 0.3,
+        "lambda_domicile": 1.16,
+        "lambda_exterieur": 1.5,
+        "divergence_pinnacle_public_pct": -0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -114,13 +114,13 @@
       "modele_b": {
         "lambda_domicile": 1.42,
         "lambda_exterieur": 1.28,
-        "divergence_pinnacle_public_pct": 0.5,
+        "divergence_pinnacle_public_pct": 0.7,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 2.07,
             "probabilite_modele": 49.2,
-            "ev_pct": 1.9
+            "ev_pct": 1.8
           }
         ]
       },
@@ -134,17 +134,27 @@
       "competition": "League 2",
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.6,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.5,
-        "value_bets": []
+        "lambda_domicile": 1.5,
+        "lambda_exterieur": 1.06,
+        "divergence_pinnacle_public_pct": 0.4,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 1.92,
+            "probabilite_modele": 52.6,
+            "ev_pct": 1.1
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Barnet vs Colchester United",
@@ -152,19 +162,19 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.83,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.96,
         "lambda_exterieur": 0.82,
-        "divergence_pinnacle_public_pct": 1.0,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.14,
+            "cote": 2.15,
             "probabilite_modele": 47.5,
-            "ev_pct": 1.8
+            "ev_pct": 2.0
           }
         ]
       },
