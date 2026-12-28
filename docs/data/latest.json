@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:42:08.645983+00:00",
+  "generated_at": "2026-12-28T03:55:43.122402+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,15 +9,15 @@
       "commence_time": "2026-12-28T08:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.62,
+        "lambda_domicile": 1.64,
         "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": 0.8,
+        "divergence_pinnacle_public_pct": 1.2,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.07,
-            "probabilite_modele": 50.7,
-            "ev_pct": 5.1
+            "cote": 2.08,
+            "probabilite_modele": 50.4,
+            "ev_pct": 4.7
           }
         ]
       },
@@ -31,14 +31,14 @@
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-28T18:00:00Z",
       "modele_a": {
-        "pari": "VICTOIRE BRAGA",
-        "cote": 1.72,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.84,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 0.94,
-        "lambda_exterieur": 1.76,
-        "divergence_pinnacle_public_pct": -0.1,
+        "lambda_exterieur": 1.82,
+        "divergence_pinnacle_public_pct": -0.8,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -57,7 +57,7 @@
             "marche": "PLUS DE 2.5 BUTS",
             "cote": 2.03,
             "probabilite_modele": 51.0,
-            "ev_pct": 3.5
+            "ev_pct": 3.6
           }
         ]
       },
@@ -73,14 +73,14 @@
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 3.16,
-        "lambda_exterieur": 0.56,
+        "lambda_exterieur": 0.54,
         "divergence_pinnacle_public_pct": 0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
             "cote": 2.12,
-            "probabilite_modele": 48.9,
-            "ev_pct": 3.7
+            "probabilite_modele": 49.4,
+            "ev_pct": 4.9
           }
         ]
       },
@@ -124,7 +124,7 @@
       "modele_b": {
         "lambda_domicile": 1.62,
         "lambda_exterieur": 0.92,
-        "divergence_pinnacle_public_pct": 0.5,
+        "divergence_pinnacle_public_pct": 0.6,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -145,9 +145,9 @@
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.06,
+            "cote": 2.02,
             "probabilite_modele": 51.9,
-            "ev_pct": 6.7
+            "ev_pct": 4.8
           }
         ]
       },
@@ -160,17 +160,21 @@
       "match": "Tottenham Hotspur vs Brighton and Hove Albion",
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 82
+      },
       "modele_b": {
-        "lambda_domicile": 1.26,
-        "lambda_exterieur": 1.32,
-        "divergence_pinnacle_public_pct": -0.4,
+        "lambda_domicile": 1.18,
+        "lambda_exterieur": 1.28,
+        "divergence_pinnacle_public_pct": -1.0,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.05,
-            "probabilite_modele": 52.0,
-            "ev_pct": 6.5
+            "cote": 2.01,
+            "probabilite_modele": 54.8,
+            "ev_pct": 9.9
           }
         ]
       },
