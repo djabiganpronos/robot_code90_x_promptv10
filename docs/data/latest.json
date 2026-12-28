@@ -1,44 +1,21 @@
 {
-  "generated_at": "2026-12-28T03:55:43.122402+00:00",
+  "generated_at": "2026-12-28T15:07:56.565237+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Sydney FC vs Macarthur FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-28T08:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.64,
-        "lambda_exterieur": 1.02,
-        "divergence_pinnacle_public_pct": 1.2,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.08,
-            "probabilite_modele": 50.4,
-            "ev_pct": 4.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "CS Maritimo vs Braga",
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-28T18:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
+        "pari": "VICTOIRE BRAGA",
+        "cote": 1.64,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 0.94,
-        "lambda_exterieur": 1.82,
-        "divergence_pinnacle_public_pct": -0.8,
+        "lambda_domicile": 0.9,
+        "lambda_exterieur": 1.84,
+        "divergence_pinnacle_public_pct": -0.4,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -50,14 +27,14 @@
       "modele_a": null,
       "modele_b": {
         "lambda_domicile": 1.54,
-        "lambda_exterieur": 1.16,
-        "divergence_pinnacle_public_pct": -0.5,
+        "lambda_exterieur": 1.12,
+        "divergence_pinnacle_public_pct": 0.3,
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.03,
-            "probabilite_modele": 51.0,
-            "ev_pct": 3.6
+            "cote": 2.05,
+            "probabilite_modele": 50.7,
+            "ev_pct": 3.9
           }
         ]
       },
@@ -72,15 +49,15 @@
       "commence_time": "2026-12-28T20:45:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 3.16,
+        "lambda_domicile": 3.12,
         "lambda_exterieur": 0.54,
-        "divergence_pinnacle_public_pct": 0.5,
+        "divergence_pinnacle_public_pct": 0.4,
         "value_bets": [
           {
             "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 49.4,
-            "ev_pct": 4.9
+            "cote": 2.08,
+            "probabilite_modele": 50.3,
+            "ev_pct": 4.8
           }
         ]
       },
@@ -97,12 +74,12 @@
       "modele_b": {
         "lambda_domicile": 1.4,
         "lambda_exterieur": 1.2,
-        "divergence_pinnacle_public_pct": -0.6,
+        "divergence_pinnacle_public_pct": -0.5,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
             "cote": 1.99,
-            "probabilite_modele": 51.8,
+            "probabilite_modele": 51.6,
             "ev_pct": 2.8
           }
         ]
@@ -117,17 +94,27 @@
       "competition": "Championship",
       "commence_time": "2026-12-29T18:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
+        "pari": "PLUS DE 2.25 BUTS",
         "cote": 1.81,
-        "indice_fixe": 82
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.62,
-        "lambda_exterieur": 0.92,
-        "divergence_pinnacle_public_pct": 0.6,
-        "value_bets": []
+        "lambda_domicile": 1.74,
+        "lambda_exterieur": 1.02,
+        "divergence_pinnacle_public_pct": 0.7,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.25 BUTS",
+            "cote": 1.96,
+            "probabilite_modele": 52.7,
+            "ev_pct": 3.3
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Casa Pia vs Famalicão",
@@ -135,19 +122,19 @@
       "commence_time": "2026-12-29T18:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.84,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.28,
-        "lambda_exterieur": 1.44,
-        "divergence_pinnacle_public_pct": 0.9,
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 1.4,
+        "divergence_pinnacle_public_pct": 0.8,
         "value_bets": [
           {
             "marche": "PLUS DE 2.5 BUTS",
-            "cote": 2.02,
-            "probabilite_modele": 51.9,
-            "ev_pct": 4.8
+            "cote": 2.03,
+            "probabilite_modele": 51.7,
+            "ev_pct": 5.0
           }
         ]
       },
@@ -161,20 +148,37 @@
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.18,
-        "lambda_exterieur": 1.28,
-        "divergence_pinnacle_public_pct": -1.0,
+        "lambda_domicile": 1.32,
+        "lambda_exterieur": 1.42,
+        "divergence_pinnacle_public_pct": 0.5,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Hull City vs Leeds United",
+      "competition": "EPL",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.04,
+        "lambda_exterieur": 1.7,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.01,
-            "probabilite_modele": 54.8,
-            "ev_pct": 9.9
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.08,
+            "probabilite_modele": 52.1,
+            "ev_pct": 8.3
           }
         ]
       },
