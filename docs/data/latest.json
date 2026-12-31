@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:06:01.078001+00:00",
+  "generated_at": "2026-12-31T04:22:47.201272+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,19 +9,19 @@
       "commence_time": "2026-12-31T08:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE MELBOURNE CITY",
-        "cote": 1.69,
+        "cote": 1.68,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.36,
-        "lambda_exterieur": 2.28,
+        "lambda_exterieur": 2.3,
         "divergence_pinnacle_public_pct": -0.3,
         "value_bets": [
           {
-            "marche": "MOINS DE 3.0 BUTS",
-            "cote": 2.14,
-            "probabilite_modele": 50.3,
-            "ev_pct": 7.5
+            "marche": "MOINS DE 3.5 BUTS",
+            "cote": 2.09,
+            "probabilite_modele": 50.0,
+            "ev_pct": 4.7
           }
         ]
       },
@@ -35,20 +35,20 @@
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-31T13:10:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.66,
-        "lambda_exterieur": 1.14,
-        "divergence_pinnacle_public_pct": 0.8,
+        "lambda_domicile": 1.58,
+        "lambda_exterieur": 1.06,
+        "divergence_pinnacle_public_pct": 0.7,
         "value_bets": [
           {
             "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.15,
-            "probabilite_modele": 47.1,
-            "ev_pct": 1.2
+            "cote": 2.06,
+            "probabilite_modele": 51.3,
+            "ev_pct": 5.5
           }
         ]
       },
@@ -63,13 +63,13 @@
       "commence_time": "2026-12-31T15:10:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.82,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.58,
         "lambda_exterieur": 1.2,
-        "divergence_pinnacle_public_pct": -0.1,
+        "divergence_pinnacle_public_pct": 0.0,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -80,19 +80,19 @@
       "commence_time": "2026-12-31T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE AL-ITTIHAD",
-        "cote": 1.48,
-        "indice_fixe": 84
+        "cote": 1.52,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.44,
-        "lambda_exterieur": 1.22,
-        "divergence_pinnacle_public_pct": 2.3,
+        "lambda_domicile": 2.38,
+        "lambda_exterieur": 1.24,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.12,
-            "probabilite_modele": 50.0,
-            "ev_pct": 6.3
+            "cote": 2.11,
+            "probabilite_modele": 49.2,
+            "ev_pct": 3.5
           }
         ]
       },
@@ -107,13 +107,13 @@
       "commence_time": "2027-01-01T04:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.84,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 2.08,
         "lambda_exterieur": 1.68,
-        "divergence_pinnacle_public_pct": -0.2,
+        "divergence_pinnacle_public_pct": -0.3,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -151,7 +151,7 @@
       "commence_time": "2027-01-01T12:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
+        "cote": 1.85,
         "indice_fixe": 78
       },
       "modele_b": {
