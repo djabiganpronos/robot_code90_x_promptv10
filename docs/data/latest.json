@@ -1,61 +1,24 @@
 {
-  "generated_at": "2026-12-31T04:22:47.201272+00:00",
+  "generated_at": "2026-12-31T13:40:34.712497+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 9,
   "matchs": [
-    {
-      "match": "Central Coast Mariners vs Melbourne City",
-      "competition": "A-League",
-      "commence_time": "2026-12-31T08:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE MELBOURNE CITY",
-        "cote": 1.68,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 1.36,
-        "lambda_exterieur": 2.3,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 3.5 BUTS",
-            "cote": 2.09,
-            "probabilite_modele": 50.0,
-            "ev_pct": 4.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Al-Ettifaq vs Al-Fayha",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-31T13:10:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
         "indice_fixe": 82
       },
       "modele_b": {
-        "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.06,
-        "divergence_pinnacle_public_pct": 0.7,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.06,
-            "probabilite_modele": 51.3,
-            "ev_pct": 5.5
-          }
-        ]
+        "lambda_domicile": 2.54,
+        "lambda_exterieur": 1.0,
+        "divergence_pinnacle_public_pct": 1.4,
+        "value_bets": []
       },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
+      "pinnacle_disponible": true
     },
     {
       "match": "Al-Kholood vs Al-Hazem",
@@ -63,16 +26,26 @@
       "commence_time": "2026-12-31T15:10:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.81,
         "indice_fixe": 78
       },
       "modele_b": {
         "lambda_domicile": 1.58,
-        "lambda_exterieur": 1.2,
-        "divergence_pinnacle_public_pct": 0.0,
-        "value_bets": []
+        "lambda_exterieur": 1.22,
+        "divergence_pinnacle_public_pct": 0.4,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.14,
+            "probabilite_modele": 46.9,
+            "ev_pct": 0.2
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Al-Ittihad vs Al-Taawoun",
@@ -80,19 +53,19 @@
       "commence_time": "2026-12-31T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE AL-ITTIHAD",
-        "cote": 1.52,
-        "indice_fixe": 78
+        "cote": 1.47,
+        "indice_fixe": 84
       },
       "modele_b": {
-        "lambda_domicile": 2.38,
-        "lambda_exterieur": 1.24,
-        "divergence_pinnacle_public_pct": 1.1,
+        "lambda_domicile": 2.46,
+        "lambda_exterieur": 1.2,
+        "divergence_pinnacle_public_pct": 2.0,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.11,
-            "probabilite_modele": 49.2,
-            "ev_pct": 3.5
+            "cote": 2.08,
+            "probabilite_modele": 50.0,
+            "ev_pct": 3.9
           }
         ]
       },
@@ -111,8 +84,8 @@
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.08,
-        "lambda_exterieur": 1.68,
+        "lambda_domicile": 2.02,
+        "lambda_exterieur": 1.74,
         "divergence_pinnacle_public_pct": -0.3,
         "value_bets": []
       },
@@ -124,19 +97,19 @@
       "commence_time": "2027-01-01T08:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE WESTERN SYDNEY WANDERERS",
-        "cote": 1.59,
+        "cote": 1.6,
         "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 2.34,
+        "lambda_domicile": 2.36,
         "lambda_exterieur": 1.32,
-        "divergence_pinnacle_public_pct": 0.9,
+        "divergence_pinnacle_public_pct": 1.1,
         "value_bets": [
           {
             "marche": "PLUS DE 3.5 BUTS",
             "cote": 2.0,
-            "probabilite_modele": 50.1,
-            "ev_pct": 0.3
+            "probabilite_modele": 50.3,
+            "ev_pct": 0.5
           }
         ]
       },
@@ -156,8 +129,8 @@
       },
       "modele_b": {
         "lambda_domicile": 1.18,
-        "lambda_exterieur": 1.56,
-        "divergence_pinnacle_public_pct": 0.7,
+        "lambda_exterieur": 1.58,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -170,7 +143,41 @@
       "modele_b": {
         "lambda_domicile": 1.38,
         "lambda_exterieur": 1.32,
-        "divergence_pinnacle_public_pct": -0.5,
+        "divergence_pinnacle_public_pct": -0.4,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Neom vs Al-Ahli",
+      "competition": "Saudi Pro League",
+      "commence_time": "2027-01-01T14:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 82
+      },
+      "modele_b": {
+        "lambda_domicile": 1.56,
+        "lambda_exterieur": 1.94,
+        "divergence_pinnacle_public_pct": 0.6,
+        "value_bets": []
+      },
+      "pinnacle_disponible": true
+    },
+    {
+      "match": "Accrington Stanley vs Shrewsbury Town",
+      "competition": "League 2",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 88
+      },
+      "modele_b": {
+        "lambda_domicile": 1.46,
+        "lambda_exterieur": 1.06,
+        "divergence_pinnacle_public_pct": -0.7,
         "value_bets": []
       },
       "pinnacle_disponible": true
