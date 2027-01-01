@@ -1,83 +1,69 @@
 {
-  "generated_at": "2027-01-01T04:40:52.889245+00:00",
+  "generated_at": "2027-01-01T14:11:37.626054+00:00",
   "erreur": null,
-  "nb_matchs": 9,
+  "nb_matchs": 11,
   "matchs": [
-    {
-      "match": "Auckland FC vs Adelaide United",
-      "competition": "A-League",
-      "commence_time": "2027-01-01T04:00:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.04,
-        "lambda_exterieur": 1.64,
-        "divergence_pinnacle_public_pct": 1.2,
-        "value_bets": [
-          {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.13,
-            "probabilite_modele": 49.4,
-            "ev_pct": 5.1
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
-    {
-      "match": "Western Sydney Wanderers vs Macarthur FC",
-      "competition": "A-League",
-      "commence_time": "2027-01-01T08:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE WESTERN SYDNEY WANDERERS",
-        "cote": 1.65,
-        "indice_fixe": 78
-      },
-      "modele_b": {
-        "lambda_domicile": 2.32,
-        "lambda_exterieur": 1.36,
-        "divergence_pinnacle_public_pct": 0.9,
-        "value_bets": [
-          {
-            "marche": "PLUS DE 3.5 BUTS",
-            "cote": 2.0,
-            "probabilite_modele": 50.3,
-            "ev_pct": 0.7
-          }
-        ]
-      },
-      "pinnacle_disponible": true,
-      "modele_c": {
-        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
-      }
-    },
     {
       "match": "Millwall vs Wolverhampton Wanderers",
       "competition": "Championship",
       "commence_time": "2027-01-01T12:30:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.14,
-        "lambda_exterieur": 1.54,
-        "divergence_pinnacle_public_pct": -0.3,
-        "value_bets": []
+        "lambda_domicile": 2.66,
+        "lambda_exterieur": 0.05,
+        "divergence_pinnacle_public_pct": -2.1,
+        "value_bets": [
+          {
+            "marche": "NUL",
+            "cote": 21.69,
+            "probabilite_modele": 6.9,
+            "ev_pct": 49.1
+          },
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.4,
+            "probabilite_modele": 50.6,
+            "ev_pct": 21.4
+          }
+        ]
       },
-      "pinnacle_disponible": true
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Abha Club vs Al-Fateh",
       "competition": "Saudi Pro League",
       "commence_time": "2027-01-01T12:50:00Z",
-      "modele_a": null,
-      "modele_b": {
-        "lambda_domicile": 1.42,
-        "lambda_exterieur": 1.26,
-        "divergence_pinnacle_public_pct": 0.9,
-        "value_bets": []
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82
       },
-      "pinnacle_disponible": true
+      "modele_b": {
+        "lambda_domicile": 2.52,
+        "lambda_exterieur": 0.07,
+        "divergence_pinnacle_public_pct": null,
+        "value_bets": [
+          {
+            "marche": "MOINS DE 2.5 BUTS",
+            "cote": 2.6,
+            "probabilite_modele": 52.3,
+            "ev_pct": 35.9
+          },
+          {
+            "marche": "NUL",
+            "cote": 12.11,
+            "probabilite_modele": 8.9,
+            "ev_pct": 7.6
+          }
+        ]
+      },
+      "pinnacle_disponible": false,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     },
     {
       "match": "Neom vs Al-Ahli",
@@ -85,15 +71,21 @@
       "commence_time": "2027-01-01T14:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.14,
-        "lambda_exterieur": 1.52,
-        "divergence_pinnacle_public_pct": 0.5,
+        "lambda_domicile": 1.08,
+        "lambda_exterieur": 1.64,
+        "divergence_pinnacle_public_pct": 12.4,
         "value_bets": [
           {
-            "marche": "MOINS DE 2.5 BUTS",
-            "cote": 2.1,
-            "probabilite_modele": 50.3,
-            "ev_pct": 5.4
+            "marche": "VICTOIRE NEOM",
+            "cote": 7.14,
+            "probabilite_modele": 25.1,
+            "ev_pct": 79.2
+          },
+          {
+            "marche": "NUL",
+            "cote": 4.57,
+            "probabilite_modele": 24.3,
+            "ev_pct": 11.1
           }
         ]
       },
@@ -112,9 +104,9 @@
         "indice_fixe": 88
       },
       "modele_b": {
-        "lambda_domicile": 1.46,
+        "lambda_domicile": 1.48,
         "lambda_exterieur": 1.06,
-        "divergence_pinnacle_public_pct": 0.4,
+        "divergence_pinnacle_public_pct": 0.8,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -125,9 +117,9 @@
       "commence_time": "2027-01-01T15:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.3,
+        "lambda_domicile": 1.28,
         "lambda_exterieur": 1.36,
-        "divergence_pinnacle_public_pct": 1.2,
+        "divergence_pinnacle_public_pct": 0.6,
         "value_bets": []
       },
       "pinnacle_disponible": true
@@ -138,14 +130,14 @@
       "commence_time": "2027-01-01T15:00:00Z",
       "modele_a": null,
       "modele_b": {
-        "lambda_domicile": 1.32,
-        "lambda_exterieur": 1.34,
-        "divergence_pinnacle_public_pct": -0.1,
+        "lambda_domicile": 1.24,
+        "lambda_exterieur": 1.46,
+        "divergence_pinnacle_public_pct": 0.1,
         "value_bets": [
           {
             "marche": "MOINS DE 2.75 BUTS",
-            "cote": 2.05,
-            "probabilite_modele": 50.4,
+            "cote": 2.1,
+            "probabilite_modele": 49.2,
             "ev_pct": 3.2
           }
         ]
@@ -160,17 +152,119 @@
       "competition": "Championship",
       "commence_time": "2027-01-01T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82
+        "pari": "VICTOIRE BIRMINGHAM CITY",
+        "cote": 1.66,
+        "indice_fixe": 78
       },
       "modele_b": {
-        "lambda_domicile": 1.66,
+        "lambda_domicile": 1.8,
         "lambda_exterieur": 0.9,
-        "divergence_pinnacle_public_pct": 1.4,
+        "divergence_pinnacle_public_pct": 1.5,
         "value_bets": []
       },
       "pinnacle_disponible": true
+    },
+    {
+      "match": "Derby County vs Blackburn Rovers",
+      "competition": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.44,
+        "lambda_exterieur": 1.26,
+        "divergence_pinnacle_public_pct": -0.5,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 1.99,
+            "probabilite_modele": 51.2,
+            "ev_pct": 1.8
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Blackpool vs Doncaster Rovers",
+      "competition": "League 1",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.16,
+        "lambda_exterieur": 1.54,
+        "divergence_pinnacle_public_pct": -2.7,
+        "value_bets": [
+          {
+            "marche": "VICTOIRE DONCASTER ROVERS",
+            "cote": 2.22,
+            "probabilite_modele": 45.9,
+            "ev_pct": 2.1
+          },
+          {
+            "marche": "MOINS DE 2.75 BUTS",
+            "cote": 2.05,
+            "probabilite_modele": 49.5,
+            "ev_pct": 1.4
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wrexham AFC vs Bolton Wanderers",
+      "competition": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78
+      },
+      "modele_b": {
+        "lambda_domicile": 1.52,
+        "lambda_exterieur": 1.22,
+        "divergence_pinnacle_public_pct": -1.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.5 BUTS",
+            "cote": 2.01,
+            "probabilite_modele": 52.3,
+            "ev_pct": 5.1
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
+    },
+    {
+      "match": "Wigan Athletic vs Bradford City",
+      "competition": "League 1",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": null,
+      "modele_b": {
+        "lambda_domicile": 1.18,
+        "lambda_exterieur": 1.4,
+        "divergence_pinnacle_public_pct": -0.0,
+        "value_bets": [
+          {
+            "marche": "PLUS DE 2.25 BUTS",
+            "cote": 2.14,
+            "probabilite_modele": 48.2,
+            "ev_pct": 3.3
+          }
+        ]
+      },
+      "pinnacle_disponible": true,
+      "modele_c": {
+        "erreur": "Correspondance d'équipe non trouvée avec confiance suffisante"
+      }
     }
   ]
 }
